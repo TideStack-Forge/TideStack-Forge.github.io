@@ -1,15 +1,17 @@
 # Handbook figures
 
-Architecture diagrams and product screenshots are copied from the Ouroboros handbook worktree, under `docs/handbook/docs/`. Keep them aligned with the corresponding handbook explanations when updating product concepts.
+Architecture diagrams and product screenshots come from the Ouroboros handbook worktree at `/Users/songmingxu/Projects/ouroboros/.worktrees/handbook`, under `docs/handbook/docs/`. Use this worktree as the update source, rather than the separately published `tidestack-docs` repository, which can lag behind it.
 
-The eight SVG diagrams were synchronized from handbook commit `b9e44f55e5`. Keep their embedded `ts-diagram` styles and gradients intact. The site's root `color-scheme` follows `data-theme`, which lets the SVGs' own `prefers-color-scheme` rules follow the selected site theme even when the operating system uses the opposite theme. No image filters or separate light/dark exports are needed.
+All nine architecture SVGs were synchronized from handbook commit `8cbb63140` on 2026-11-23. Editable sources now live in `docs/diagrams/architecture/` in that worktree; generated SVGs live in `docs/handbook/docs/.assets/diagrams/architecture/`. Verify their SHA-256 hashes against `docs/handbook/docs/.assets/diagrams/manifest.json` before copying. Keep the figures aligned with their handbook explanations.
 
-- `system-collaboration.svg`, `metadata-assembly.svg`: `concepts/architecture/.assets/`, with the same filenames.
-- `application-request.svg`, `deployment-isolation.svg`: `concepts/architecture/.assets/application-request-sequence.svg` and `deployment-and-isolation.svg`.
-- `frontend-architecture.svg`, `backend-architecture.svg`: `concepts/architecture/.assets/frontend-technical-architecture.svg` and `backend-technical-architecture.svg`.
-- `platform-architecture.svg`: `concepts/platform-architecture/.assets/platform-overall-architecture.svg`.
-- `runtime-architecture.svg`: `concepts/runtime-base-architecture/.assets/runtime-base-overall-architecture.svg`.
-- `foundation-architecture.svg`: extracted from the refined `foundation` iframe in `docs/marketing/architecture-style-study/index.html` in the same handbook worktree at `b9e44f55e5`. Its companion `foundation.html` contains the same figure. The SVG keeps the source's labels, capability boundaries, icon licenses, gradients and theme styles; the repeated brand/title strip is removed, and `viewBox="24 240 1552 1612"` crops the surrounding page margins. The remaining outer capability boundary describes product scope and is intentionally preserved.
+Keep the generated `drawio ts-diagram` styles, gradients and node IDs intact. The site's root `color-scheme` follows `data-theme`, which lets the SVGs' own `prefers-color-scheme` rules follow the selected site theme even when the operating system uses the opposite theme. Copy the eight detailed diagrams unchanged and update HTML width/height from their SVG roots. Bump the image and full-size link URLs' versions in `architecture.html` when updating figures.
+
+- `system-collaboration.svg`, `metadata-assembly.svg`: generated files with the same names.
+- `application-request.svg`, `deployment-isolation.svg`: `application-request-sequence.svg` and `deployment-and-isolation.svg`.
+- `frontend-architecture.svg`, `backend-architecture.svg`: `frontend-technical-architecture.svg` and `backend-technical-architecture.svg`.
+- `platform-architecture.svg`: `platform-overall-architecture.svg`.
+- `runtime-architecture.svg`: `runtime-base-overall-architecture.svg`.
+- `foundation-architecture.svg`: `tidestack-foundation-architecture.svg`. For the website, remove the repeated brand/title nodes `foundation-1` through `foundation-5`, set width/height to `1552`/`1822`, and use `viewBox="24 240 1552 1822"` to crop the title strip and surrounding margins. Preserve all capability groups, including work management, and their boundaries. Recalculate the crop if the source dimensions change.
 - `business-model.png`: `low-code/development-platform-menus/.assets/business-model/fields-and-relations.png`.
 - `page-designer.png`: `low-code/development-platform-menus/.assets/ui-schema/visual-editor.png`.
 - `logicflow-editor.png`: `low-code/development-platform-menus/.assets/logicflow/editor-overview.png`.
