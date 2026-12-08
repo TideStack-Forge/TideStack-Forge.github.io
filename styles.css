@@ -1888,6 +1888,337 @@ body {
     }
 
 
+    /* Annual color fields group independent milestones on one continuous rail. */
+    body:has(.ouro-roadmap-page) {
+      overflow-x: clip;
+    }
+
+    .ouro-roadmap-page {
+      --roadmap-year-width: 192px;
+      --roadmap-rail-offset: 24px;
+    }
+
+    .ouro-roadmap-page .ouro-detail-hero {
+      max-width: 840px;
+      margin-bottom: var(--ouro-space-6);
+    }
+
+    .ouro-roadmap-nav {
+      position: sticky;
+      top: var(--ouro-hero-top);
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--ouro-space-2);
+      margin-bottom: var(--ouro-space-7);
+      padding: var(--ouro-space-3) 0;
+      border-bottom: 1px solid var(--ouro-line);
+      background: color-mix(in srgb, var(--ouro-background) 94%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .ouro-roadmap-nav a {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--ouro-space-2);
+      min-height: 40px;
+      padding: var(--ouro-space-2) var(--ouro-space-4);
+      border-radius: var(--ouro-radius-medium);
+      color: var(--ouro-ink-2);
+      font-size: 14px;
+      font-weight: 500;
+      transition: background-color 160ms ease, color 160ms ease;
+    }
+
+    .ouro-roadmap-nav a::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--roadmap-accent);
+    }
+
+    .ouro-roadmap-nav a:hover,
+    .ouro-roadmap-nav a:focus-visible {
+      background: color-mix(in srgb, var(--roadmap-accent) 12%, var(--ouro-background));
+      color: var(--ouro-ink);
+    }
+
+    .ouro-roadmap-nav a:focus-visible {
+      outline: 2px solid var(--roadmap-accent);
+      outline-offset: 2px;
+    }
+
+    .ouro-roadmap-nav [data-year="2022"],
+    .ouro-roadmap-year[data-year="2022"] { --roadmap-accent: #078b9c; }
+    .ouro-roadmap-nav [data-year="2023"],
+    .ouro-roadmap-year[data-year="2023"] { --roadmap-accent: #3974d7; }
+    .ouro-roadmap-nav [data-year="2024"],
+    .ouro-roadmap-year[data-year="2024"] { --roadmap-accent: #7a65b7; }
+    .ouro-roadmap-nav [data-year="2025"],
+    .ouro-roadmap-year[data-year="2025"] { --roadmap-accent: #278573; }
+    .ouro-roadmap-nav [data-year="2026"],
+    .ouro-roadmap-year[data-year="2026"] { --roadmap-accent: #5369b5; }
+    .ouro-roadmap-nav [data-year="future"],
+    .ouro-roadmap-year[data-year="future"] { --roadmap-accent: #058d9d; }
+
+    .ouro-roadmap-section > .ouro-h2 {
+      margin-bottom: var(--ouro-space-2);
+      font-size: 20px;
+    }
+
+    .ouro-roadmap-section > .ouro-body {
+      color: var(--ouro-ink-2);
+      font-size: 14px;
+    }
+
+    .ouro-roadmap-timeline {
+      position: relative;
+      display: grid;
+      gap: var(--ouro-space-5);
+      margin: var(--ouro-space-6) 0 0;
+      padding: 0;
+      list-style: none;
+      isolation: isolate;
+    }
+
+    .ouro-roadmap-timeline::before {
+      content: "";
+      position: absolute;
+      z-index: 1;
+      inset-inline-start: calc(var(--roadmap-year-width) + var(--roadmap-rail-offset) - 1px);
+      top: var(--ouro-space-6);
+      bottom: var(--ouro-space-6);
+      width: 2px;
+      background: var(--ouro-line);
+      pointer-events: none;
+    }
+
+    .ouro-roadmap-year {
+      display: grid;
+      grid-template-columns: var(--roadmap-year-width) minmax(0, 1fr);
+      align-items: start;
+      border: 1px solid color-mix(in srgb, var(--roadmap-accent) 18%, var(--ouro-line));
+      border-radius: 20px;
+      background: color-mix(in srgb, var(--roadmap-accent) 7%, var(--ouro-surface));
+      scroll-margin-top: 96px;
+    }
+
+    .ouro-roadmap-year-heading {
+      position: sticky;
+      top: calc(var(--ouro-hero-top) + 96px);
+      padding: var(--ouro-space-6) var(--ouro-space-5);
+    }
+
+    .ouro-roadmap-year-heading h3 {
+      margin-bottom: var(--ouro-space-3);
+      color: color-mix(in srgb, var(--roadmap-accent) 68%, var(--ouro-ink));
+      font-size: 56px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.05em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ouro-roadmap-year-heading p {
+      max-width: 16ch;
+      color: var(--ouro-ink-2);
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.6;
+      text-wrap: balance;
+    }
+
+    .ouro-roadmap-milestones {
+      position: relative;
+      z-index: 2;
+      min-width: 0;
+      margin: 0;
+      padding: var(--ouro-space-2) 40px var(--ouro-space-2) 56px;
+      list-style: none;
+    }
+
+    .ouro-roadmap-milestone {
+      --roadmap-dot-size: 8px;
+      --roadmap-node-padding: var(--ouro-space-4);
+      position: relative;
+      display: grid;
+      grid-template-columns: 104px minmax(0, 1fr);
+      gap: var(--ouro-space-5);
+      padding: var(--roadmap-node-padding) 0;
+    }
+
+    .ouro-roadmap-milestone + .ouro-roadmap-milestone {
+      border-top: 1px solid color-mix(in srgb, var(--roadmap-accent) 12%, transparent);
+    }
+
+    .ouro-roadmap-milestone::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: calc(-32px - var(--roadmap-dot-size) / 2);
+      top: calc(var(--roadmap-node-padding) + 12px - var(--roadmap-dot-size) / 2);
+      width: var(--roadmap-dot-size);
+      height: var(--roadmap-dot-size);
+      border: 2px solid var(--roadmap-accent);
+      border-radius: 50%;
+      background: var(--roadmap-accent);
+      box-shadow: 0 0 0 5px color-mix(in srgb, var(--roadmap-accent) 7%, var(--ouro-surface));
+    }
+
+    .ouro-roadmap-date {
+      padding-top: 2px;
+      color: var(--ouro-ink-2);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 24px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ouro-roadmap-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--ouro-space-1);
+    }
+
+    .ouro-roadmap-phase,
+    .ouro-roadmap-status {
+      color: var(--ouro-ink-2);
+      font-size: 12px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+
+    .ouro-roadmap-status {
+      padding: var(--ouro-space-1) var(--ouro-space-2);
+      border: 1px solid color-mix(in srgb, var(--roadmap-accent) 24%, var(--ouro-line));
+      border-radius: var(--ouro-radius-small);
+      background: color-mix(in srgb, var(--roadmap-accent) 8%, var(--ouro-surface));
+    }
+
+    .ouro-roadmap-content h4 {
+      margin-bottom: var(--ouro-space-2);
+      color: var(--ouro-ink);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.5;
+      text-wrap: balance;
+    }
+
+    .ouro-roadmap-content p {
+      max-width: 62ch;
+      color: var(--ouro-ink-2);
+      font-size: 14px;
+      line-height: 1.75;
+      overflow-wrap: anywhere;
+    }
+
+    .ouro-roadmap-major {
+      --roadmap-dot-size: 16px;
+      --roadmap-node-padding: var(--ouro-space-6);
+    }
+
+    .ouro-roadmap-major .ouro-roadmap-content h4 {
+      font-size: 20px;
+    }
+
+    .ouro-roadmap-major .ouro-roadmap-content p {
+      font-size: 16px;
+    }
+
+    .ouro-roadmap-year[data-year="future"] {
+      background: color-mix(in srgb, var(--roadmap-accent) 12%, var(--ouro-surface));
+    }
+
+    .ouro-roadmap-year[data-year="future"] .ouro-roadmap-year-heading h3 {
+      font-size: 40px;
+      letter-spacing: -0.03em;
+    }
+
+    .ouro-roadmap-future::before {
+      background: color-mix(in srgb, var(--roadmap-accent) 12%, var(--ouro-surface));
+      box-shadow: 0 0 0 5px color-mix(in srgb, var(--roadmap-accent) 12%, var(--ouro-surface));
+    }
+
+    .ouro-roadmap-note {
+      margin-top: var(--ouro-space-5);
+    }
+
+    @media (max-width: 959px) {
+      .ouro-roadmap-page {
+        --roadmap-year-width: 0px;
+      }
+
+      .ouro-roadmap-nav {
+        gap: var(--ouro-space-1);
+        margin-bottom: var(--ouro-space-6);
+      }
+
+      .ouro-roadmap-nav a {
+        min-height: 40px;
+        padding: var(--ouro-space-2) var(--ouro-space-3);
+        font-size: 13px;
+      }
+
+      .ouro-roadmap-year {
+        grid-template-columns: minmax(0, 1fr);
+        border-radius: var(--ouro-radius-large);
+        scroll-margin-top: 128px;
+      }
+
+      .ouro-roadmap-year-heading {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--ouro-space-3) var(--ouro-space-5);
+        padding: var(--ouro-space-6) var(--ouro-space-5) var(--ouro-space-4) 56px;
+      }
+
+      .ouro-roadmap-year-heading h3 {
+        margin-bottom: 0;
+        font-size: 40px;
+      }
+
+      .ouro-roadmap-year-heading p {
+        font-size: 13px;
+      }
+
+      .ouro-roadmap-milestones {
+        padding: 0 var(--ouro-space-5) var(--ouro-space-2) 56px;
+      }
+
+      .ouro-roadmap-milestone {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--ouro-space-1);
+      }
+
+      .ouro-roadmap-meta {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: var(--ouro-space-2);
+      }
+
+      .ouro-roadmap-major {
+        --roadmap-node-padding: var(--ouro-space-5);
+      }
+
+      .ouro-roadmap-major .ouro-roadmap-content h4 {
+        font-size: 18px;
+      }
+
+      .ouro-roadmap-major .ouro-roadmap-content p {
+        font-size: 15px;
+      }
+
+      .ouro-roadmap-date {
+        padding-top: 0;
+      }
+
+    }
+
     /* Architecture and feature detail pages share the existing site tokens. */
     .ouro-detail-page {
       padding: calc(var(--ouro-hero-top) + var(--ouro-space-8)) 0 var(--ouro-space-8);

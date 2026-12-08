@@ -11,3 +11,7 @@ Organization GitHub Pages site for TideStack Forge.
 
 Local branch: `master`
 Repository: `TideStack-Forge.github.io`
+
+## Roadmap content
+
+The roadmap uses `roadmap.html` for structure and Chinese fallback text, `site.js` for Chinese and English copy, and `styles.css` for presentation. See [coverage and editorial review](docs/roadmap-review.md) for milestone evidence and selection decisions.
