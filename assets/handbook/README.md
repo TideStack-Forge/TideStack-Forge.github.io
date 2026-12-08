@@ -1,6 +1,6 @@
 # Handbook figures
 
-Architecture diagrams and product screenshots come from the Ouroboros handbook worktree at `/Users/songmingxu/Projects/ouroboros/.worktrees/handbook`, under `docs/handbook/docs/`. Use this worktree as the update source, rather than the separately published `tidestack-docs` repository, which can lag behind it.
+Architecture diagrams and product screenshots come from `docs/handbook/docs/` in the Ouroboros handbook worktree. Use the handbook source as the update source. The separately published `tidestack-docs` repository can lag behind it.
 
 All nine architecture SVGs were synchronized from handbook commit `8cbb63140` on 2026-11-23. Editable sources now live in `docs/diagrams/architecture/` in that worktree; generated SVGs live in `docs/handbook/docs/.assets/diagrams/architecture/`. Verify their SHA-256 hashes against `docs/handbook/docs/.assets/diagrams/manifest.json` before copying. Keep the figures aligned with their handbook explanations.
 
@@ -19,3 +19,5 @@ Keep the generated `drawio ts-diagram` styles, gradients and node IDs intact. Th
 - `app-workspace.png`: `low-code/.assets/current-system/app-dashboard.png`.
 
 Figures retain their original Chinese labels. English pages provide translated explanations and identify the full-size references as Chinese.
+
+Screenshots use the anonymous sample account `demo`. When updating them, review visible account labels and image metadata before publishing. Preserve source commit IDs, dates, and third-party copyright information.
