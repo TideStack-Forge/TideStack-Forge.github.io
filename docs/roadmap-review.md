@@ -153,7 +153,7 @@ TideForge 依据 `feat/symphony@744a22ff9b771caa10a858e713b667b0d737f5be` 已提
 
 ## 考据材料
 
-本地材料位于 `/Users/songmingxu/Documents/Codex/2026-12-07/plaud/`。
+考据资料包按 2026-12-07 归档，以下路径相对于该资料包根目录。
 
 - `outputs/潮汐栈发展时间线.md`、`outputs/潮汐栈时间线-提交证据.md`、录音逐字稿。
 - `work/git-history.json` 保存 154 个归档仓库或副本的提交。
