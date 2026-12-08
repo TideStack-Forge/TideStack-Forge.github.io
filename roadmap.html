@@ -27,7 +27,7 @@
     })();
   </script>
   <link rel="stylesheet" href="styles.css?v=20261208b">
-  <script src="site.js?v=20261208b" defer></script>
+  <script src="site.js?v=20261208d" defer></script>
   <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js" defer onload="window.tidestackRefreshIcons && window.tidestackRefreshIcons()"></script>
 </head>
 <body>
@@ -273,9 +273,48 @@
           <li class="ouro-roadmap-year" data-year="2024" id="roadmap-2024">
             <header class="ouro-roadmap-year-heading">
               <h3>2024</h3>
-              <p data-i18n="roadmap-year-2024-title">业务治理</p>
+              <p data-i18n="roadmap-year-2024-title">融合开发</p>
             </header>
             <ol class="ouro-roadmap-milestones" role="list">
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-approval-designer-date">2024.01</p>
+                  <span class="ouro-roadmap-phase" data-i18n="roadmap-history-approval-designer-phase">交互升级</span>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-approval-designer-title">审批流设计器</h4>
+                  <p data-i18n="roadmap-history-approval-designer-body">重构审批画布与节点配置，联动审批方式和人员选择，让审批规则在可视化设计中更清晰。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone ouro-roadmap-major">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-unified-engineering-date">2024.02—03</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-unified-engineering-title">前后端统一工程</h4>
+                  <p data-i18n="roadmap-history-unified-engineering-body">将核心引擎、业务模块、前端与开发平台纳入统一工程，支持跨模块维护和前后端协同开发。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-model-page-customization-date">2024.04—05</p>
+                  <span class="ouro-roadmap-phase" data-i18n="roadmap-history-model-page-customization-phase">能力升级</span>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-model-page-customization-title">业务模型页面定制</h4>
+                  <p data-i18n="roadmap-history-model-page-customization-body">预览业务模型生成的页面，将页面克隆为可独立编辑的 UI Schema，并按业务需要定制关联选择器。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-logic-designer-date">2024.05</p>
+                  <span class="ouro-roadmap-phase" data-i18n="roadmap-history-logic-designer-phase">交互升级</span>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-logic-designer-title">逻辑流设计器</h4>
+                  <p data-i18n="roadmap-history-logic-designer-body">通过非模态属性面板编辑节点与连线，保留未知节点的可见信息，让流程调整和扩展更方便。</p>
+                </div>
+              </li>
               <li class="ouro-roadmap-milestone ouro-roadmap-major">
                 <div class="ouro-roadmap-meta">
                   <p class="ouro-roadmap-date" data-i18n="roadmap-history-plugins-date">2024.05—06</p>
@@ -283,6 +322,42 @@
                 <div class="ouro-roadmap-content">
                   <h4 data-i18n="roadmap-history-plugins-title">数据模型插件</h4>
                   <p data-i18n="roadmap-history-plugins-body">通过可复用插件补充审计、访问控制和软删除，让通用数据规则随模型生效。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-realtime-channel-date">2024.08</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-realtime-channel-title">WebSocket 通道</h4>
+                  <p data-i18n="roadmap-history-realtime-channel-body">通过实时通道向页面推送消息，支持按用户或会话传递日志与状态变化。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-dev-helper-date">2024.09</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-dev-helper-title">开发助手</h4>
+                  <p data-i18n="roadmap-history-dev-helper-body">将扩展工程中的模型与配置回传开发平台，并响应上下文刷新，让代码扩展参与同一应用的开发联调。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-debug-console-date">2024.11—12</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-debug-console-title">开发调试控制台</h4>
+                  <p data-i18n="roadmap-history-debug-console-body">在应用页面集中查看运行日志和容器状态，并操作测试应用与开发助手。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone ouro-roadmap-major">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-mixed-metadata-date">2024.12</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-mixed-metadata-title">混合元数据</h4>
+                  <p data-i18n="roadmap-history-mixed-metadata-body">在开发平台统一查看可视化配置与代码扩展提供的元数据，识别来源和覆盖关系，让两种开发方式围绕同一份应用定义协作。</p>
                 </div>
               </li>
               <li class="ouro-roadmap-milestone">
@@ -299,7 +374,7 @@
           <li class="ouro-roadmap-year" data-year="2025" id="roadmap-2025">
             <header class="ouro-roadmap-year-heading">
               <h3>2025</h3>
-              <p data-i18n="roadmap-year-2025-title">自动化与协作</p>
+              <p data-i18n="roadmap-year-2025-title">应用复用与交付</p>
             </header>
             <ol class="ouro-roadmap-milestones" role="list">
               <li class="ouro-roadmap-milestone">
@@ -313,12 +388,112 @@
               </li>
               <li class="ouro-roadmap-milestone ouro-roadmap-major">
                 <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-message-queue-date">2025.04</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-message-queue-title">消息队列</h4>
+                  <p data-i18n="roadmap-history-message-queue-body">配置消息生产者与消费者绑定，由逻辑流发送或处理消息，让业务处理能够异步衔接。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-business-import-date">2025.08</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-business-import-title">业务模型 Excel 导入</h4>
+                  <p data-i18n="roadmap-history-business-import-body">按业务模型配置 Excel 列与字段的映射，通过生成的导入流程批量录入业务数据。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone ouro-roadmap-major">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-environment-datasources-date">2025.09</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-environment-datasources-title">环境数据源</h4>
+                  <p data-i18n="roadmap-history-environment-datasources-body">将应用使用的数据源名称映射到平台数据源，并按环境选择连接配置，让同一应用定义适配不同开发与测试环境。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone ouro-roadmap-major">
+                <div class="ouro-roadmap-meta">
                   <p class="ouro-roadmap-date" data-i18n="roadmap-history-versioning-date">2025.09</p>
                   <span class="ouro-roadmap-phase" data-i18n="roadmap-history-versioning-phase">能力升级</span>
                 </div>
                 <div class="ouro-roadmap-content">
                   <h4 data-i18n="roadmap-history-versioning-title">应用资源分支协作</h4>
                   <p data-i18n="roadmap-history-versioning-body">为已有应用版本管理增加分支切换与合并，让应用资源支持并行修改和版本追溯。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone ouro-roadmap-major">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-app-templates-date">2025.09—10</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-app-templates-title">应用模板</h4>
+                  <p data-i18n="roadmap-history-app-templates-body">将已有应用沉淀为模板，再从模板创建新应用，让经过积累的应用结构和配置得到复用。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-app-packages-date">2025.10</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-app-packages-title">应用交付包</h4>
+                  <p data-i18n="roadmap-history-app-packages-body">将应用定义与相关文件打包导出或导入，支持开发工作区之间的应用迁移与交接。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-component-libraries-date">2025.11</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-component-libraries-title">平台组件库</h4>
+                  <p data-i18n="roadmap-history-component-libraries-body">集中管理组件库的安装与应用引用，让自定义界面组件按应用复用，并随运行入口加载。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-workspace-widgets-date">2025.11</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-workspace-widgets-title">工作台小组件</h4>
+                  <p data-i18n="roadmap-history-workspace-widgets-body">以可复用小组件组合个人工作台，配置模板、布局与内容，并保存用户自己的工作台设置。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-server-export-date">2025.11</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-server-export-title">服务端 Excel 导出</h4>
+                  <p data-i18n="roadmap-history-server-export-body">按业务模型配置选择导出字段，由服务端查询数据并生成 Excel，方便业务数据的提取与后续整理。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-resource-management-date">2025.12</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-resource-management-title">应用资源管理</h4>
+                  <p data-i18n="roadmap-history-resource-management-body">将图片、模板等文件作为应用资源统一组织、管理与读取，为应用复用文件素材提供稳定入口。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-document-management-date">2025.12</p>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-document-management-title">文档管理</h4>
+                  <p data-i18n="roadmap-history-document-management-body">通过文档库和目录组织共享文件，为浏览、上传、下载与管理分别设置权限。</p>
+                </div>
+              </li>
+              <li class="ouro-roadmap-milestone">
+                <div class="ouro-roadmap-meta">
+                  <p class="ouro-roadmap-date" data-i18n="roadmap-history-appointments-date">2025.12</p>
+                  <span class="ouro-roadmap-phase" data-i18n="roadmap-history-appointments-phase">模型扩展</span>
+                </div>
+                <div class="ouro-roadmap-content">
+                  <h4 data-i18n="roadmap-history-appointments-title">岗位任职模型</h4>
+                  <p data-i18n="roadmap-history-appointments-body">在组织模型中区分员工、岗位与任职关系，描述主职、兼任和任职有效期，为人员职责解析提供更细的依据。</p>
                 </div>
               </li>
             </ol>
