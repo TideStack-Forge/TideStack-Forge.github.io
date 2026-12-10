@@ -8,6 +8,14 @@ const translations = {
     title: "潮汐栈 — 需求进，应用出",
     description: "以业务语义为中心，让 AI 与开发者协同构建企业应用。从业务建模到应用交付，让页面、流程与代码在同一平台持续演进。",
     pages: {
+      community: {
+        title: "社区与社群 — 潮汐栈",
+        description: "查阅 AI+ 知识库，与开发者交流潮汐栈的使用与实践。",
+      },
+      contact: {
+        title: "商业合作 — 潮汐栈",
+        description: "了解潮汐栈开放的技术体系、自主采用与专业引入方式，以及覆盖培训、实施、部署和后续演进的持续支持。",
+      },
       home: {
         title: "潮汐栈 — 需求进，应用出",
         description: "以业务语义为中心，让 AI 与开发者协同构建企业应用。从业务建模到应用交付，让页面、流程与代码在同一平台持续演进。",
@@ -18,11 +26,11 @@ const translations = {
       },
       features: {
         title: '特性 — 潮汐栈',
-        description: "用业务模型组织数据、页面、接口、流程与权限，让模型、代码与 AI 协同构建应用，并持续积累可复用资产。",
+        description: "了解潮汐栈的业务对象建模、业务关系建模、逻辑流运行诊断，以及页面、审批、集成与权限能力。",
       },
       roadmap: {
         title: '路线图 — 潮汐栈',
-        description: "回顾潮汐栈自 2022 年起在模型、流程与开发平台上的持续积累，了解 TideStack Skills、TideForge 与 MCP 的 AI 演进方向。",
+        description: "回顾潮汐栈自 2022 年起的模型、流程与开发平台积累，了解技术基座和 AI 两个方向的持续演进及当前研发状态。",
       },
     },
     themeToggle: {
@@ -31,6 +39,152 @@ const translations = {
     },
     localeLabel: '语言切换',
     text: {
+      "nav-community": "社区",
+      "community-title": "社区与社群",
+      "community-intro": "查阅知识库，与开发者交流潮汐栈的使用与实践。",
+      "community-knowledge-title": "AI+ 知识库",
+      "community-knowledge-copy": "查阅 AI 使用方法、提示词与工具实践。",
+      "community-knowledge-action": "打开飞书知识库",
+      "community-group-title": "微信交流群",
+      "community-qr-alt": "微信交流群二维码",
+      "community-scan": "使用微信扫码加入",
+      "community-full-image": "查看二维码原图",
+      "community-loading": "正在加载二维码。",
+      "community-empty": "群二维码暂不可用，可通过商业合作表单联系。",
+      "community-updating": "群二维码待更新，可通过商业合作表单联系。",
+      "community-expired": "群二维码已到期，可通过商业合作表单联系。",
+      "community-contact": "联系与合作",
+      "community-expiry-template": "{date}前有效（北京时间）",
+
+      "contact-inquiry-title": "聊聊您的需求",
+      "contact-inquiry-copy": "留下邮箱与需求，便于我们了解您的情况并回复。",
+      "footer-contact-title": "商业合作",
+      "footer-contact-copy": "讨论平台使用、培训与项目支持。",
+      "footer-contact-link": "聊聊您的需求",
+      "pricing-contact-action": "聊聊您的需求",
+      "contact-eyebrow": "商业合作",
+      "contact-fields-label": "咨询信息",
+      "contact-name-label": "姓名（选填）",
+      "contact-company-label": "公司（选填）",
+      "contact-email-label": "邮箱（必填）",
+      "contact-message-label": "需求说明（必填）",
+      "contact-data-note": "提交的信息仅用于回复本次咨询，并由 Web3Forms 处理和转发。请勿填写密码或与咨询无关的敏感信息。",
+      "contact-status-preparing": "咨询通道准备中，暂未开放发送。您可以先阅读文档与服务说明。",
+      "contact-status-ready": "填写邮箱和需求说明后即可发送。姓名与公司可选填。",
+      "contact-status-sending": "正在提交，请稍候。",
+      "contact-status-success": "咨询已提交。我们会通过您填写的邮箱回复。",
+      "contact-status-error": "发送未获确认，请稍后重试。已保留填写内容。",
+      "contact-submit-preparing": "通道准备中",
+      "contact-submit-ready": "发送咨询",
+      "contact-submit-sending": "正在发送…",
+      "contact-message-required": "请填写需求说明。",
+
+      "nav-pricing": "商业合作",
+      "pricing-title": "开放的技术体系，持续的专业支持",
+      "pricing-intro": "企业团队可以自主采用和扩展潮汐栈，也可以通过专业合作引入整套技术体系，获得覆盖学习、实施、部署与后续演进的技术支持。",
+      "pricing-options-label": "开源版本与专业服务",
+      "pricing-open-title": "开源版本",
+      "pricing-open-price": "免费",
+      "pricing-open-audience": "面向能够自主开发和维护的企业团队与实施伙伴。",
+      "pricing-open-scope": "不设功能、用户数、应用数量或使用期限限制，支持商业使用、私有部署和按需修改。",
+      "pricing-open-start": "团队可以根据业务需要组织开发与部署。从文档了解平台，再使用公开源码开始实践。",
+      "pricing-docs": "阅读文档",
+      "pricing-source": "查看公开源码",
+      "pricing-service-title": "专业服务",
+      "pricing-service-price": "体系引入与持续支持",
+      "pricing-service-audience": "面向希望引入整套技术体系、建设团队能力，并获得项目指导与持续支持的企业团队和实施伙伴。",
+      "pricing-service-scope": "围绕团队正在建设的应用，约定学习目标、项目范围、协作方式和交付内容。",
+      "pricing-service-period": "可以按项目开展，也可以在约定周期内持续协作。",
+      "pricing-service-action": "了解服务内容",
+      "pricing-stages-title": "从上手到上线，获得适合项目的指导与支持",
+      "pricing-stage-learning-title": "学会平台，完成第一次实践",
+      "pricing-stage-learning-body": "结合团队的开发背景安排平台入门和实操培训，帮助开发者理解模型、页面与流程的协作方式，并完成适合项目的练习。",
+      "pricing-stage-modeling-title": "把业务需求转成应用设计",
+      "pricing-stage-modeling-body": "围绕具体业务梳理对象与关系，指导页面、权限和流程设计，帮助团队明确配置方式、扩展位置与验证重点。",
+      "pricing-stage-development-title": "解决开发与集成中的问题",
+      "pricing-stage-development-body": "针对代码扩展、组件使用和已有系统对接提供答疑与技术分析，帮助团队理解问题原因，选择适合当前应用的处理方式。",
+      "pricing-stage-deployment-title": "准备部署，处理上线问题",
+      "pricing-stage-deployment-body": "结合部署环境核对应用准备、配置与验证步骤，协助排查部署和运行问题，为上线准备提供技术支持。",
+      "pricing-stage-upgrades-title": "支持后续变更与升级",
+      "pricing-stage-upgrades-body": "根据业务变化和维护情况，讨论模型调整、兼容性与升级路径，帮助团队安排后续工作。",
+      "pricing-scope-title": "怎样确定合作范围",
+      "pricing-scope-input": "先说明业务目标、团队情况、使用版本、部署环境和期望周期。",
+      "pricing-scope-agreement": "双方据此确认需要的培训与支持、职责分工、交付内容和协作安排，再确定投入及报价。",
+      "pricing-scope-period": "服务范围、投入、响应安排和交付时间在具体合作中约定。",
+      "pricing-faq-title": "常见问题",
+      "pricing-faq-commercial-question": "商业项目可以免费使用吗？",
+      "pricing-faq-commercial-answer": "可以。开源版本支持商业使用、私有部署和按需修改，使用时应遵守适用的开源及第三方许可证。",
+      "pricing-faq-services-question": "专业服务包含什么，怎样报价？",
+      "pricing-faq-services-answer": "专业服务提供培训、设计与实施指导、开发集成答疑、部署排查及后续变更升级支持。实际内容按项目约定，报价根据目标、范围、复杂度和周期确定。",
+      "pricing-faq-targeted-question": "可以只选择单项培训或专项支持吗？",
+      "pricing-faq-targeted-answer": "可以。可以围绕单项培训、专项问题或整个项目讨论合作范围，并约定相应的交付、投入和协作周期。",
+      "pricing-license-note": "开源代码及第三方依赖适用各自许可证，使用、修改和分发时应履行相应义务。",
+      "pricing-assets-note": "当前可获取的资产以真实公开仓库和文档为准。",
+      "pricing-roadmap-note": "未来方向的成熟度以路线图各节点状态为准。",
+      "pricing-roadmap-link": "查看路线图",
+
+      'roadmap-foundation-mini-program-body': "为服务申请、信息采集和业务查询提供轻量入口，规划从应用定义生成小程序页面与交互。",
+      'roadmap-foundation-mini-program-status': "规划中",
+      'roadmap-foundation-mini-program-title': "小程序生成",
+      'roadmap-foundation-mobile-app-body': "让现场录入、任务处理与业务查询延伸到移动端，规划复用业务模型和页面定义生成 App。",
+      'roadmap-foundation-mobile-app-status': "规划中",
+      'roadmap-foundation-mobile-app-title': "移动端 App 生成",
+      'feat-visual-modeling-intro': "先定义客户、订单、商品等业务对象，再梳理它们之间的关系。",
+      'feat-visual-modeling-title': "可视化建模",
+      'roadmap-ai-summary': "依托平台模型与工具，让 AI 辅助应用开发和研发协作。",
+      'roadmap-foundation-summary': "完善业务应用的运行、组织、扩展与多端交付基础。",
+      'feat-flow-diagnostics-normal-group': "正常执行",
+      'feat-flow-diagnostics-error-group': "异常执行",
+      'feat-flow-diagnostics-node-caption': "节点输入输出",
+      'feat-flow-diagnostics-error-detail-caption': "错误详情",
+      'feat-flow-diagnostics-image-note': "各图组展示独立执行示例。窄屏可横向滑动图片，查看路径及节点细节，也可打开完整高清图。",
+      'feat-image-open': "查看高清原图",
+      'home-feature-flow-diagnostics': "逻辑流可视化诊断 →",
+      'home-feature-model-editor': "业务对象建模 →",
+      'home-feature-modeling': "业务关系建模 →",
+      'feat-flow-diagnostics-error-caption': "异常定位",
+      'feat-flow-diagnostics-figure-caption': "正常执行路径",
+      'feat-flow-diagnostics-scope': "当前验证范围为本地平台中的测试应用，目标生产环境验证仍待完成。",
+      'feat-flow-diagnostics-error-body': "从失败节点查看异常原因与调用堆栈，将错误详情和执行位置对应起来，缩小排查范围。",
+      'feat-flow-diagnostics-error-title': "异常定位与详情",
+      'feat-flow-diagnostics-node-body': "在节点详情中查看带语法高亮的 JSON 输入与输出，核对字段和值，追踪本次执行的数据变化。",
+      'feat-flow-diagnostics-node-title': "节点输入输出",
+      'feat-flow-diagnostics-path-body': "进入只读诊断后，画布保留当前缩放与位置，同时标出实际经过的连线。执行记录与路径对应，便于理解分支选择。",
+      'feat-flow-diagnostics-path-title': "真实执行路径",
+      'feat-flow-diagnostics-intro': "在原编辑画布中查看真实执行路径，结合节点输入输出和异常详情定位问题。",
+      'feat-flow-diagnostics-title': "逻辑流可视化诊断",
+      'feat-model-editor-figure-caption': "业务对象建模",
+      'feat-model-editor-save-body': "保存写入工作区中的模型文件，提交再将选定的变更纳入版本记录。模型及关联资源的待提交变更可以一并核对。",
+      'feat-model-editor-save-title': "保存与提交",
+      'feat-model-editor-definition-body': "两种编辑方式承载相同的正式模型。打开编辑器只读取定义，涉及关联资源或语义取舍时，由开发者明确确认。",
+      'feat-model-editor-definition-title': "同一份模型定义",
+      'feat-model-editor-intro': "在可视化界面中配置字段、对象关系与页面视图。经典编辑与可视化编辑共用同一份正式模型，已有定义可以沿原有方式继续维护。",
+      'feat-model-editor-title': "业务对象建模",
+      'feat-modeling-figure-caption': "可视化建模",
+      'feat-modeling-collaboration-body': "在同一开发工作区同步画布操作，布局和视图通过应用版本控制维护。完整多人流程仍在验证中。",
+      'feat-modeling-collaboration-title': "工作区协作",
+      'feat-modeling-views-body': "按模块分组查看模型，为不同业务关注点维护独立视图。自由布局和分组布局分别保存，便于在总览与局部关系间切换。",
+      'feat-modeling-views-title': "模块与视图",
+      'feat-modeling-relations-body': "把模型加入画布，查看对象间已有的关联。通过搜索、详情和直接关系检查，从总览进入具体模型编辑。",
+      'feat-modeling-relations-title': "模型关系",
+      'feat-modeling-intro': "在业务模型的列表与可视化标签页间切换，从全局关系图理解业务对象，再按模块分组和视图聚焦需要处理的模型。",
+      'feat-modeling-title': "业务关系建模",
+      'feat-nav-feat-flow-diagnostics': "运行诊断",
+      'feat-nav-feat-modeling': "可视化建模",
+      'roadmap-ai-label': "AI",
+      'roadmap-foundation-multi-tenant-body': "完善租户上下文、数据与访问隔离，为多租户应用明确运行与授权边界。",
+      'roadmap-foundation-multi-tenant-status': "研发中",
+      'roadmap-foundation-multi-tenant-title': "多租户隔离",
+      'roadmap-foundation-role-projection-body': "拟将组织关系映射到应用角色与权限，让组织职责参与授权配置。",
+      'roadmap-foundation-role-projection-status': "方案设计中",
+      'roadmap-foundation-role-projection-title': "组织角色投射",
+      'roadmap-foundation-multi-client-body': "为 Web、App 和微信小程序分别配置菜单入口与访问权限，让同一业务在不同终端提供合适的入口。",
+      'roadmap-foundation-multi-client-status': "研发中",
+      'roadmap-foundation-multi-client-title': "多端菜单与权限",
+      'roadmap-foundation-document-chain-body': "连接上下游业务单据，按规则转换字段、分配数量并追溯来源，保留单据之间的业务关联。",
+      'roadmap-foundation-document-chain-status': "研发中",
+      'roadmap-foundation-document-chain-title': "单据链",
+      'roadmap-foundation-label': "技术基座",
       'feat-integration-external-title': "外部接口",
       'feat-integration-external-body': "配置外部 HTTP / RPC 服务的认证、请求方法、地址与参数映射，设置超时和重试，再由逻辑流或代码调用。特殊协议或认证方式通过后端扩展接入。",
       'feat-nav-feat-feedback': "通知与实时反馈",
@@ -157,15 +311,13 @@ const translations = {
       'feat-nav-feat-permissions': "权限与组织",
       'feat-nav-feat-development': "开发与交付",
       'feat-nav-feat-example': "组合示例",
-      'feat-models-figure-caption': "业务模型编辑器：配置字段、类型、校验与对象关系",
-      'feat-models-figure-open': "查看完整界面",
       'feat-models-card-0-title': "字段与关系",
       'feat-models-card-0-body': "配置字段类型、必填和校验，关联订单与明细、客户与联系人；使用数据字典统一状态和分类，专用字段可通过类型扩展。",
       'feat-models-card-1-title': "标准页面与接口",
       'feat-models-card-1-body': "按视图配置投影列表、新建、编辑和详情页面；模型定义关联的数据结构与 WebAPI 使用各自的运行契约。",
       'feat-models-card-2-title': "业务动作与事实",
       'feat-models-card-2-body': "把提交订单、审核、取消等操作定义为动作，绑定逻辑流或后端实现；用事件记录审核通过等事实，供后续订阅处理。",
-      'feat-models-doc': "查看业务模型建模步骤 →",
+      'feat-models-doc': "查看业务对象建模指南 →",
       'feat-models-title': "定义业务对象，连起字段、关系和操作",
       'feat-models-intro': "从订单、客户、合同等业务对象开始，在一处维护字段含义、对象关系、页面视图、业务动作和访问规则。",
       'feat-pages-figure-caption': "UI Schema 可视化编辑器：组合页面组件、布局与交互",
@@ -179,14 +331,12 @@ const translations = {
       'feat-pages-doc': "选择适合的页面实现方式 →",
       'feat-pages-title': "从标准表单，到专用业务工作台",
       'feat-pages-intro': "简单页面通过配置完成，需要调整结构时编辑 UI Schema，复杂交互再使用组件或独立页面扩展。",
-      'feat-flows-figure-caption': "逻辑流编辑器：编排节点、连线、输入输出与业务处理",
-      'feat-flows-figure-open': "查看完整界面",
       'feat-flows-card-0-title': "节点与条件分支",
       'feat-flows-card-0-body': "连接数据操作、转换和接口调用节点，配置输入输出映射与分支条件；例如校验订单、计算金额，再保存处理结果。",
       'feat-flows-card-1-title': "表达式、脚本与扩展",
       'feat-flows-card-1-body': "表达式处理默认值和短计算，脚本完成局部计算与分支；需要专用算法或协议时，注册自定义节点或调用代码实现。",
-      'feat-flows-card-2-title': "调用与调试",
-      'feat-flows-card-2-body': "逻辑流可作为业务动作或 WebAPI 的实现，也可由计划任务或消息消费者调用。通过调试会话检查节点输入输出，定位失败步骤。",
+      'feat-flows-card-2-title': "调用入口",
+      'feat-flows-card-2-body': "逻辑流可作为业务动作或 WebAPI 的实现，也可由计划任务或消息消费者调用。",
       'feat-flows-doc': "了解规则、脚本与逻辑流 →",
       'feat-flows-title': "逻辑流：编排机器执行的业务步骤",
       'feat-flows-intro': "用节点与连线组织数据读取、校验、计算和接口调用，按条件分支完成一次自动处理。适用于保存前校验、金额计算、数据转换和系统同步。",
@@ -206,8 +356,6 @@ const translations = {
       'feat-permissions-doc': "了解组织、权限与配置 →",
       'feat-permissions-title': "从入口到字段，配置业务访问范围",
       'feat-permissions-intro': "角色、岗位和组织定义人员职责，权限项约束菜单、页面和接口，数据规则继续约束能看到哪些记录、哪些字段。",
-      'feat-development-figure-caption': "应用开发工作区：模型关系、开发入口、运行工具栏与最近修改",
-      'feat-development-figure-open': "查看完整界面",
       'feat-development-card-0-title': "沿用工程工具",
       'feat-development-card-0-body': "通过 IDEA / VS Code 插件编辑元数据并绑定项目，用 Java / Spring Boot 实现后端扩展，用组件和微前端扩展界面；本地 IDE 可与平台测试实例联调。",
       'feat-development-card-1-title': "让 AI 读懂任务",
@@ -235,17 +383,17 @@ const translations = {
       'source-link-components': "开放组件",
       'source-link-docs': "阅读手册",
       'standalone-roadmap-title': "路线图",
-      'standalone-roadmap-copy': "自 2022 年起，潮汐栈持续建设模型驱动的应用平台，让数据、界面、流程与业务协作逐步贯通，并向 AI 驱动的应用研发演进。",
+      'standalone-roadmap-copy': "自 2022 年起，潮汐栈持续建设模型驱动的应用平台，让数据、界面、流程与业务协作逐步贯通。未来沿技术基座和 AI 两个方向继续演进。",
       'roadmap-history-title': "研发历程与未来方向",
       'roadmap-history-note': "日期记录起稿、初版或能力升级。近期研发节点另标当前状态。",
-      'roadmap-ai-note': "未来方向的具体交付时间随研发进展与实际规划确定。",
+      'roadmap-ai-note': "未来节点按用户使用场景组织，具体交付时间随各方向研发进展与实际规划确定。",
       'roadmap-nav-label': "路线图年份导航",
       'roadmap-year-2022-title': "模型与引擎",
       'roadmap-year-2023-title': "应用开发平台",
       'roadmap-year-2024-title': "融合开发",
       'roadmap-year-2025-title': "应用复用与交付",
       'roadmap-year-2026-title': "应用能力体系",
-      'roadmap-year-future-title': "AI 研发",
+      'roadmap-year-future-title': "技术基座与 AI",
       'roadmap-future-label': "未来",
       'roadmap-history-data-date': "2022.03",
       'roadmap-history-data-title': "动态数据模型",
@@ -414,14 +562,14 @@ const translations = {
       'roadmap-history-printing-title': "打印模块",
       'roadmap-history-printing-body': "通过模板将业务数据生成单据、报表和 Word 文档，继续完成真实打印设备与文档版式验证。",
       'roadmap-ai-forge-title': "TideForge",
-      'roadmap-ai-forge-status': "研发中",
-      'roadmap-ai-forge-body': "面向企业应用研发，串联需求、设计、Agent 执行、人工评审与验证，当前聚焦本地技术预览。",
+      'roadmap-ai-forge-status': "单机技术预览",
+      'roadmap-ai-forge-body': "串联需求、设计、Agent 执行、人工评审与验证，探索企业应用的 AI 研发协作。",
       'roadmap-ai-skills-title': "TideStack Skills",
       'roadmap-ai-skills-status': "持续完善",
       'roadmap-ai-skills-body': "持续完善已有的平台开发技能，帮助 AI 依据平台知识、资源规范和验证方法复用能力构建应用。",
       'roadmap-ai-mcp-title': "MCP 平台工具服务",
-      'roadmap-ai-mcp-status': "规划中",
-      'roadmap-ai-mcp-body': "规划向外部 AI 助手开放潮汐栈平台工具，使其能够通过 MCP 使用平台能力。具体工具与授权范围将在后续设计中确定。",
+      'roadmap-ai-mcp-status': "内部验证中",
+      'roadmap-ai-mcp-body': "通过 MCP 连接 AI 助手与平台工具，围绕明确的授权范围逐步开放可调用能力。",
       'roadmap-history-migration-date': "2022.11—12",
       'roadmap-history-migration-title': "模型驱动结构迁移",
       'roadmap-history-migration-body': "根据模型变化比较数据库结构并生成迁移方案，按配置执行结构更新，让数据结构随业务模型演进。",
@@ -576,23 +724,14 @@ const translations = {
       'footer-brand-title': '潮汐栈',
       'footer-brand-copy': "以业务语义为中心，让 AI 与开发者协同构建企业应用。",
       'footer-product-title': '产品',
-      'footer-product-capabilities': '能力',
       'footer-product-architecture': '架构',
       'footer-product-roadmap': '路线图',
       'footer-dev-title': '开发者',
       'footer-dev-docs': '文档',
       'footer-dev-jetbrains': 'JetBrains 插件',
       'footer-dev-vscode': 'VS Code 插件',
-      'footer-dev-api': 'API 参考',
       'footer-dev-github': 'GitHub',
-      'footer-resource-title': '资源',
-      'footer-resource-blog': '博客',
-      'footer-resource-changelog': '更新日志',
-      'footer-resource-community': '社区',
       'footer-copyright': '© 2026 潮汐栈 TideStack. 保留所有权利。',
-      'footer-privacy': '隐私政策',
-      'footer-terms': '服务条款',
-      'footer-github .btn-label': 'GitHub',
     },
   },
   en: {
@@ -600,6 +739,14 @@ const translations = {
     title: "TideStack — Requirements in, applications out",
     description: "Centered on business semantics, AI and developers collaborate to build enterprise applications. Pages, workflows, and code evolve on one platform from modeling through delivery.",
     pages: {
+      community: {
+        title: "Community — TideStack",
+        description: "Explore the AI+ knowledge base and discuss TideStack usage and practical experience with developers.",
+      },
+      contact: {
+        title: "Work with us — TideStack",
+        description: "Explore TideStack’s open technology foundation, independent adoption and guided platform adoption, with training, implementation guidance, deployment assistance and ongoing support.",
+      },
       home: {
         title: "TideStack — Requirements in, applications out",
         description: "Centered on business semantics, AI and developers collaborate to build enterprise applications. Pages, workflows, and code evolve on one platform from modeling through delivery.",
@@ -610,11 +757,11 @@ const translations = {
       },
       features: {
         title: 'Features — TideStack',
-        description: "Organize data, pages, APIs, workflows, and permissions with business models. Build with models, code, and AI while accumulating reusable assets.",
+        description: "Explore Business object modeling, Business relationship modeling, logic flow runtime diagnostics, pages, approvals, integrations and permissions in TideStack.",
       },
       roadmap: {
         title: 'Roadmap — TideStack',
-        description: "Explore TideStack’s development since 2022 across models, workflows, and platform engineering, plus its AI direction through TideStack Skills, TideForge, and MCP.",
+        description: "Explore TideStack’s development since 2022 and the technical foundation and AI directions, with current development status.",
       },
     },
     themeToggle: {
@@ -623,6 +770,152 @@ const translations = {
     },
     localeLabel: 'Language selector',
     text: {
+      "nav-community": "Community",
+      "community-title": "Community",
+      "community-intro": "Explore the knowledge base and discuss TideStack usage and practical experience with developers.",
+      "community-knowledge-title": "AI+ knowledge base",
+      "community-knowledge-copy": "Explore AI methods, prompts and practical ways to use tools.",
+      "community-knowledge-action": "Open Feishu knowledge base",
+      "community-group-title": "WeChat discussion group",
+      "community-qr-alt": "WeChat group QR code",
+      "community-scan": "Scan with WeChat to join",
+      "community-full-image": "View original QR image",
+      "community-loading": "Loading the QR code.",
+      "community-empty": "The group QR code is unavailable. You can reach us through the business inquiry form.",
+      "community-updating": "The group QR code needs updating. You can reach us through the business inquiry form.",
+      "community-expired": "The group QR code has expired. You can reach us through the business inquiry form.",
+      "community-contact": "Contact us",
+      "community-expiry-template": "Valid before {date} (Beijing time)",
+
+      "contact-inquiry-title": "Tell us about your needs",
+      "contact-inquiry-copy": "Leave your email and describe your needs so we can understand your situation and reply.",
+      "footer-contact-title": "Work with us",
+      "footer-contact-copy": "Discuss platform use, training and project support.",
+      "footer-contact-link": "Discuss your needs",
+      "pricing-contact-action": "Discuss your needs",
+      "contact-eyebrow": "Work with us",
+      "contact-fields-label": "Inquiry details",
+      "contact-name-label": "Name (optional)",
+      "contact-company-label": "Company (optional)",
+      "contact-email-label": "Email (required)",
+      "contact-message-label": "Your needs (required)",
+      "contact-data-note": "Your submission is used only to reply to this inquiry and is processed and forwarded by Web3Forms. Please leave out passwords and sensitive information unrelated to your inquiry.",
+      "contact-status-preparing": "The consultation channel is being prepared. Sending is currently unavailable. You can explore the documentation and services in the meantime.",
+      "contact-status-ready": "Enter your email and describe your needs to send an inquiry. Name and company are optional.",
+      "contact-status-sending": "Submitting your inquiry. Please wait.",
+      "contact-status-success": "Your inquiry has been submitted. We will reply using the email you provided.",
+      "contact-status-error": "Submission could not be confirmed. Please try again later. Your entries have been kept.",
+      "contact-submit-preparing": "Channel being prepared",
+      "contact-submit-ready": "Send inquiry",
+      "contact-submit-sending": "Sending…",
+      "contact-message-required": "Please describe your needs.",
+
+      "nav-pricing": "Work with us",
+      "pricing-title": "An open technology foundation, backed by ongoing support",
+      "pricing-intro": "Adopt and extend TideStack independently, or work with us to bring its full technology stack into your team, with support across learning, implementation, deployment and ongoing development.",
+      "pricing-options-label": "Open-source edition and professional services",
+      "pricing-open-title": "Open-source edition",
+      "pricing-open-price": "Free",
+      "pricing-open-audience": "For enterprise teams and implementation partners who develop and maintain applications independently.",
+      "pricing-open-scope": "No limits on features, users, applications or duration of use. Commercial use, private deployment and modification are supported.",
+      "pricing-open-start": "Organize development and deployment around your business needs. Learn through the documentation, then start building with the public source code.",
+      "pricing-docs": "Read the docs",
+      "pricing-source": "View public source",
+      "pricing-service-title": "Professional services",
+      "pricing-service-price": "Platform adoption and ongoing support",
+      "pricing-service-audience": "For enterprise teams and implementation partners looking to adopt the full technology stack, build team capabilities and receive project guidance and ongoing support.",
+      "pricing-service-scope": "Agree on learning goals, project scope, ways of working and deliverables around the application your team is building.",
+      "pricing-service-period": "Work together on a project or receive ongoing support within an agreed period.",
+      "pricing-service-action": "Explore the services",
+      "pricing-stages-title": "Guidance and support from first steps to deployment",
+      "pricing-stage-learning-title": "Learn the platform through practice",
+      "pricing-stage-learning-body": "Introductory and practical training reflects your team’s development background. Developers learn how models, pages and workflows work together through exercises relevant to the project.",
+      "pricing-stage-modeling-title": "Turn business needs into application design",
+      "pricing-stage-modeling-body": "Clarify business objects and relationships, with guidance on pages, permissions and workflows. Identify what to configure, where to extend and what to validate.",
+      "pricing-stage-development-title": "Work through development and integration issues",
+      "pricing-stage-development-body": "Get answers and technical analysis for code extensions, components and connections to existing systems. Understand the cause of an issue and choose an approach suited to your application.",
+      "pricing-stage-deployment-title": "Prepare deployment and troubleshoot rollout issues",
+      "pricing-stage-deployment-body": "Review application readiness, configuration and validation steps for your deployment environment. Get help diagnosing deployment and runtime issues as you prepare to go live.",
+      "pricing-stage-upgrades-title": "Plan subsequent changes and upgrades",
+      "pricing-stage-upgrades-body": "Discuss model changes, compatibility and upgrade paths as business needs and maintenance requirements evolve, so your team can plan the next steps.",
+      "pricing-scope-title": "Define the scope of collaboration",
+      "pricing-scope-input": "Start with your business goals, team background, platform version, deployment environment and expected timeframe.",
+      "pricing-scope-agreement": "Use that context to agree on training and support, responsibilities, deliverables and collaboration arrangements, then determine the effort and quote.",
+      "pricing-scope-period": "Service scope, effort, response arrangements and delivery dates are agreed for each engagement.",
+      "pricing-faq-title": "Frequently asked questions",
+      "pricing-faq-commercial-question": "Can I use the open-source edition for commercial projects?",
+      "pricing-faq-commercial-answer": "Yes. The open-source edition supports commercial use, private deployment and modification, subject to the applicable open-source and third-party licenses.",
+      "pricing-faq-services-question": "What do professional services include, and how are they priced?",
+      "pricing-faq-services-answer": "Services cover training, design and implementation guidance, development and integration questions, deployment troubleshooting, and support for changes and upgrades. The agreed work is quoted according to goals, scope, complexity and timeframe.",
+      "pricing-faq-targeted-question": "Can I choose a single training course or targeted support?",
+      "pricing-faq-targeted-answer": "Yes. An engagement can focus on a single training course, a specific technical issue or a whole project, with agreed deliverables, effort and duration.",
+      "pricing-license-note": "Open-source code and third-party dependencies are subject to their respective licenses. Use, modification and distribution must follow the applicable obligations.",
+      "pricing-assets-note": "Currently available assets are those provided in the public repositories and documentation.",
+      "pricing-roadmap-note": "The maturity of future directions follows the status shown for each roadmap node.",
+      "pricing-roadmap-link": "View the roadmap",
+
+      'roadmap-foundation-mini-program-body': "Provide lightweight access to service requests, data collection and business queries through planned mini-program generation from application definitions.",
+      'roadmap-foundation-mini-program-status': "Planned",
+      'roadmap-foundation-mini-program-title': "Mini-program generation",
+      'roadmap-foundation-mobile-app-body': "Bring field data entry, task handling and business queries to mobile devices through planned app generation from business models and page definitions.",
+      'roadmap-foundation-mobile-app-status': "Planned",
+      'roadmap-foundation-mobile-app-title': "Mobile app generation",
+      'feat-visual-modeling-intro': "Define business objects such as customers, orders and products, then explore the relationships between them.",
+      'feat-visual-modeling-title': "Visual modeling",
+      'roadmap-ai-summary': "Build on platform models and tools to help AI support application development and development collaboration.",
+      'roadmap-foundation-summary': "Strengthen runtime, organization, extension and multi-client delivery foundations for business applications.",
+      'feat-flow-diagnostics-normal-group': "Successful execution",
+      'feat-flow-diagnostics-error-group': "Failed execution",
+      'feat-flow-diagnostics-node-caption': "Node inputs and outputs",
+      'feat-flow-diagnostics-error-detail-caption': "Error details",
+      'feat-flow-diagnostics-image-note': "Each group shows an independent execution example. On narrow screens, scroll the images horizontally to inspect paths and node details, or open the full-size capture.",
+      'feat-image-open': "View full-size image",
+      'home-feature-flow-diagnostics': "Visual logic flow diagnostics →",
+      'home-feature-model-editor': "Business object modeling →",
+      'home-feature-modeling': "Business relationship modeling →",
+      'feat-flow-diagnostics-error-caption': "Exception location",
+      'feat-flow-diagnostics-figure-caption': "Successful execution path",
+      'feat-flow-diagnostics-scope': "Currently validated with a test application on the local platform. Validation in the target production environment remains pending.",
+      'feat-flow-diagnostics-error-body': "Inspect the cause and stack trace at a failed node. Exception details are tied to the execution location to narrow the investigation.",
+      'feat-flow-diagnostics-error-title': "Exception location and details",
+      'feat-flow-diagnostics-node-body': "Inspect syntax-highlighted JSON inputs and outputs in node details to check fields and values and trace data changes in that execution.",
+      'feat-flow-diagnostics-node-title': "Node inputs and outputs",
+      'feat-flow-diagnostics-path-body': "Read-only diagnostics preserve the canvas position and zoom while highlighting the connections actually traversed. Execution records correspond to the path to explain branch choices.",
+      'feat-flow-diagnostics-path-title': "Actual execution paths",
+      'feat-flow-diagnostics-intro': "Inspect real execution paths on the original editing canvas, and use node inputs, outputs and exception details to locate problems.",
+      'feat-flow-diagnostics-title': "Visual logic flow diagnostics",
+      'feat-model-editor-figure-caption': "Business object modeling",
+      'feat-model-editor-save-body': "Saving writes model files to the workspace. Committing adds selected changes to version history. Pending changes to models and related resources can be reviewed together.",
+      'feat-model-editor-save-title': "Saving and committing",
+      'feat-model-editor-definition-body': "Both editing modes use the same formal model. Opening the editor reads the definition. Related resources and semantic choices require explicit developer confirmation.",
+      'feat-model-editor-definition-title': "One model definition",
+      'feat-model-editor-intro': "Configure fields, object relationships, and page views visually. Classic and visual editing share the same formal model, so existing definitions can continue through their established editing flow.",
+      'feat-model-editor-title': "Business object modeling",
+      'feat-modeling-figure-caption': "Visual modeling",
+      'feat-modeling-collaboration-body': "Canvas operations synchronize within one development workspace, with layouts and views maintained through application version control. Complete multi-user workflows remain under validation.",
+      'feat-modeling-collaboration-title': "Workspace collaboration",
+      'feat-modeling-views-body': "View models grouped by module and maintain independent views for different business concerns. Free and grouped layouts are saved separately for moving between the overview and focused relationships.",
+      'feat-modeling-views-title': "Modules and views",
+      'feat-modeling-relations-body': "Add models to the canvas and inspect their existing relationships. Search, details, and direct relationships provide a path from the overview to individual model editing.",
+      'feat-modeling-relations-title': "Model relationships",
+      'feat-modeling-intro': "Switch between the business model list and visual modeling tabs. Explore relationships across business objects, then focus on selected models through module groups and views.",
+      'feat-modeling-title': "Business relationship modeling",
+      'feat-nav-feat-flow-diagnostics': "Runtime diagnostics",
+      'feat-nav-feat-modeling': "Visual modeling",
+      'roadmap-ai-label': "AI",
+      'roadmap-foundation-multi-tenant-body': "Develops tenant context, data isolation and access controls to define runtime and authorization boundaries for multi-tenant applications.",
+      'roadmap-foundation-multi-tenant-status': "In development",
+      'roadmap-foundation-multi-tenant-title': "Tenant isolation",
+      'roadmap-foundation-role-projection-body': "A proposed mapping from organizational relationships to application roles and permissions brings organizational responsibilities into access configuration.",
+      'roadmap-foundation-role-projection-status': "Design in progress",
+      'roadmap-foundation-role-projection-title': "Organization-to-role projection",
+      'roadmap-foundation-multi-client-body': "Provides separate menu entries and access permissions for Web, mobile apps and WeChat mini-programs, giving each client an appropriate entry to the same business capabilities.",
+      'roadmap-foundation-multi-client-status': "In development",
+      'roadmap-foundation-multi-client-title': "Multi-client menus and permissions",
+      'roadmap-foundation-document-chain-body': "Connects upstream and downstream business documents, applying configured rules to field conversion, quantity allocation and source tracing while preserving their business relationships.",
+      'roadmap-foundation-document-chain-status': "In development",
+      'roadmap-foundation-document-chain-title': "Document Chain",
+      'roadmap-foundation-label': "Technical foundation",
       'feat-integration-external-title': "External APIs",
       'feat-integration-external-body': "Configure authentication, request methods, URLs, and parameter mappings for external HTTP/RPC services, including timeouts and retries. Invoke them from logic flows or code, using backend extensions for specialized protocols or authentication.",
       'feat-nav-feat-feedback': "Notifications and live feedback",
@@ -749,15 +1042,13 @@ const translations = {
       'feat-nav-feat-permissions': "Access control",
       'feat-nav-feat-development': "Development",
       'feat-nav-feat-example': "Example",
-      'feat-models-figure-caption': "Business model editor: fields, types, validation, and relationships",
-      'feat-models-figure-open': "Open full screenshot (Chinese)",
       'feat-models-card-0-title': "Fields and relationships",
       'feat-models-card-0-body': "Configure types, required fields, and validation; relate orders to line items or customers to contacts; and share status values through dictionaries. Custom field types support specialized needs.",
       'feat-models-card-1-title': "Standard pages and APIs",
       'feat-models-card-1-body': "Project list, create, edit, and detail pages from view configuration. Related data structures and WebAPI definitions retain their own runtime contracts.",
       'feat-models-card-2-title': "Actions and facts",
       'feat-models-card-2-body': "Define actions such as submit, approve, and cancel, backed by a logic flow or backend implementation. Record facts such as approval as events for downstream subscriptions.",
-      'feat-models-doc': "Follow the business modeling guide →",
+      'feat-models-doc': "View the business object modeling guide →",
       'feat-models-title': "Define business objects, fields, relationships, and actions",
       'feat-models-intro': "Start with objects such as orders, customers, and contracts. Maintain field semantics, relationships, views, actions, and access rules together.",
       'feat-pages-figure-caption': "Visual UI Schema editor: components, layouts, and interactions",
@@ -771,14 +1062,12 @@ const translations = {
       'feat-pages-doc': "Choose a page implementation →",
       'feat-pages-title': "From standard forms to specialized workbenches",
       'feat-pages-intro': "Configure standard pages, edit UI Schema when layouts or interactions need customization, and use components or independent page extensions for specialized interactions.",
-      'feat-flows-figure-caption': "Logic flow editor: nodes, connections, input/output mapping, and business processing",
-      'feat-flows-figure-open': "Open full screenshot (Chinese)",
       'feat-flows-card-0-title': "Nodes and conditional branches",
       'feat-flows-card-0-body': "Connect data operations, transformations, and API calls; configure input/output mappings and branch conditions. For example, validate an order, calculate its total, and save the result.",
       'feat-flows-card-1-title': "Expressions, scripts, and extensions",
       'feat-flows-card-1-body': "Use expressions for defaults and short calculations, scripts for local computation and branching, and custom nodes or code for specialized algorithms and protocols.",
-      'feat-flows-card-2-title': "Invocation and debugging",
-      'feat-flows-card-2-body': "Use a logic flow to implement a business action or WebAPI, or invoke it from a scheduled task or message consumer. Inspect node inputs and outputs in debugging sessions to locate failures.",
+      'feat-flows-card-2-title': "Invocation entry points",
+      'feat-flows-card-2-body': "A logic flow can implement a business action or WebAPI, or be invoked by a scheduled task or message consumer.",
       'feat-flows-doc': "Explore rules, scripts, and logic flows →",
       'feat-flows-title': "Logic flows: compose automated business processing",
       'feat-flows-intro': "Compose data reads, validation, computation, and API calls with nodes and connections. Conditional branches handle automated processing such as pre-save checks, amount calculations, data transformations, and system synchronization.",
@@ -798,8 +1087,6 @@ const translations = {
       'feat-permissions-doc': "Explore organization, permissions, and configuration →",
       'feat-permissions-title': "Control access from navigation down to individual fields",
       'feat-permissions-intro': "Roles, positions, and organizations describe responsibilities. Permission items control menus, pages, and endpoints; data rules constrain accessible records and fields.",
-      'feat-development-figure-caption': "Application workspace: model relationships, development entry points, runtime tools, and recent changes",
-      'feat-development-figure-open': "Open full screenshot (Chinese)",
       'feat-development-card-0-title': "Use familiar engineering tools",
       'feat-development-card-0-body': "Edit metadata and bind projects through IDEA/VS Code plugins. Implement backend extensions in Java/Spring Boot, extend interfaces with components or microfrontends, and debug against platform test instances from the IDE.",
       'feat-development-card-1-title': "Give AI the right context",
@@ -827,17 +1114,17 @@ const translations = {
       'source-link-components': "Open components",
       'source-link-docs': "Read docs",
       'standalone-roadmap-title': "Roadmap",
-      'standalone-roadmap-copy': "Since 2022, TideStack has steadily developed a model-driven application platform, connecting data, interfaces, workflows, and business collaboration while advancing toward AI-driven development.",
+      'standalone-roadmap-copy': "Since 2022, TideStack has steadily developed a model-driven application platform, connecting data, interfaces, workflows, and business collaboration. Future work continues across the technical foundation and AI.",
       'roadmap-history-title': "Development history and future directions",
       'roadmap-history-note': "Dates record initial drafts, early implementations, or capability upgrades. Recent work also shows its current status.",
-      'roadmap-ai-note': "Delivery timing for future directions will follow development progress and product planning.",
+      'roadmap-ai-note': "Future nodes are organized around user scenarios. Delivery timing will follow development progress and product planning for each direction.",
       'roadmap-nav-label': "Roadmap year navigation",
       'roadmap-year-2022-title': "Models and engines",
       'roadmap-year-2023-title': "Application platform",
       'roadmap-year-2024-title': "Fusion development",
       'roadmap-year-2025-title': "Application reuse and delivery",
       'roadmap-year-2026-title': "Application capabilities",
-      'roadmap-year-future-title': "AI development",
+      'roadmap-year-future-title': "Technical foundation and AI",
       'roadmap-future-label': "Future",
       'roadmap-history-data-date': "Mar 2022",
       'roadmap-history-data-title': "Dynamic data model",
@@ -1006,14 +1293,14 @@ const translations = {
       'roadmap-history-printing-title': "Printing module",
       'roadmap-history-printing-body': "The printing module generates business documents, reports, and Word files from templates, with physical printer and document layout validation still to complete.",
       'roadmap-ai-forge-title': "TideForge",
-      'roadmap-ai-forge-status': "In development",
-      'roadmap-ai-forge-body': "An AI orchestration product for enterprise application development, connecting requirements, design, agent execution, human review and verification. Current work focuses on a local technical preview.",
+      'roadmap-ai-forge-status': "Single-machine technical preview",
+      'roadmap-ai-forge-body': "Connects requirements, design, agent execution, human review and verification to explore collaboration with AI in enterprise application development.",
       'roadmap-ai-skills-title': "TideStack Skills",
       'roadmap-ai-skills-status': "Ongoing refinement",
       'roadmap-ai-skills-body': "Existing development skills capture platform knowledge, resource definitions and validation methods, with ongoing refinement to help AI build applications on TideStack.",
       'roadmap-ai-mcp-title': "MCP platform tool service",
-      'roadmap-ai-mcp-status': "Planned",
-      'roadmap-ai-mcp-body': "Plan to expose TideStack platform tools to external AI assistants through MCP. The available tools and authorization scope will be determined during design.",
+      'roadmap-ai-mcp-status': "Internal validation",
+      'roadmap-ai-mcp-body': "Connects AI assistants and platform tools through MCP, with callable capabilities gradually made available within a clearly defined authorization scope.",
       'roadmap-history-migration-date': "Nov–Dec 2022",
       'roadmap-history-migration-title': "Model-driven schema migration",
       'roadmap-history-migration-body': "Model-driven migration compares database structures against model changes, generates migration plans, and applies configured updates as business models evolve.",
@@ -1168,23 +1455,14 @@ const translations = {
       'footer-brand-title': 'TideStack',
       'footer-brand-copy': "Centered on business semantics, AI and developers collaborate to build enterprise applications.",
       'footer-product-title': 'Product',
-      'footer-product-capabilities': 'Capabilities',
       'footer-product-architecture': 'Architecture',
       'footer-product-roadmap': 'Roadmap',
       'footer-dev-title': 'Developers',
       'footer-dev-docs': 'Docs',
       'footer-dev-jetbrains': 'JetBrains plugin',
       'footer-dev-vscode': 'VS Code extension',
-      'footer-dev-api': 'API reference',
       'footer-dev-github': 'GitHub',
-      'footer-resource-title': 'Resources',
-      'footer-resource-blog': 'Blog',
-      'footer-resource-changelog': 'Changelog',
-      'footer-resource-community': 'Community',
       'footer-copyright': '© 2026 TideStack. All rights reserved.',
-      'footer-privacy': 'Privacy Policy',
-      'footer-terms': 'Terms of Service',
-      'footer-github .btn-label': 'GitHub',
     },
   },
 };
@@ -1287,26 +1565,6 @@ const textTargets = {
   'cta p': '#cta .ouro-cta-subtitle',
   'footer-cta-primary .btn-label': '[data-dom-id="footer-cta-primary"] .btn-label',
   'footer-cta-secondary .btn-label': '[data-dom-id="footer-cta-secondary"] .btn-label',
-  'footer-brand-title': 'footer .font-semibold',
-  'footer-brand-copy': 'footer .grid > div:nth-of-type(1) p',
-  'footer-product-title': 'footer .grid > div:nth-of-type(2) h4',
-  'footer-product-capabilities': 'footer .grid > div:nth-of-type(2) li:nth-of-type(1) a',
-  'footer-product-architecture': 'footer .grid > div:nth-of-type(2) li:nth-of-type(2) a',
-  'footer-product-roadmap': 'footer .grid > div:nth-of-type(2) li:nth-of-type(3) a',
-  'footer-dev-title': 'footer .grid > div:nth-of-type(3) h4',
-  'footer-dev-docs': 'footer .grid > div:nth-of-type(3) li:nth-of-type(1) a',
-  'footer-dev-jetbrains': 'footer .grid > div:nth-of-type(3) li:nth-of-type(2) a',
-  'footer-dev-vscode': 'footer .grid > div:nth-of-type(3) li:nth-of-type(3) a',
-  'footer-dev-api': 'footer .grid > div:nth-of-type(3) li:nth-of-type(4) a',
-  'footer-dev-github': 'footer .grid > div:nth-of-type(3) li:nth-of-type(5) a',
-  'footer-resource-title': 'footer .grid > div:nth-of-type(4) h4',
-  'footer-resource-blog': 'footer .grid > div:nth-of-type(4) li:nth-of-type(1) a',
-  'footer-resource-changelog': 'footer .grid > div:nth-of-type(4) li:nth-of-type(2) a',
-  'footer-resource-community': 'footer .grid > div:nth-of-type(4) li:nth-of-type(3) a',
-  'footer-copyright': 'footer .border-t > p',
-  'footer-privacy': 'footer .border-t a:nth-of-type(1)',
-  'footer-terms': 'footer .border-t a:nth-of-type(2)',
-  'footer-github .btn-label': 'footer .border-t a:nth-of-type(3) .btn-label',
 };
 
 function getStoredValue(key) {
@@ -1475,8 +1733,209 @@ function bindMobileMenu() {
   });
 
   window.addEventListener('resize', () => {
-    if (window.innerWidth >= 1024) setMobileMenu(false);
+    if (window.innerWidth >= 1120) setMobileMenu(false);
   });
+}
+
+function mountSiteFooter() {
+  const footer = document.querySelector('[data-site-footer]');
+  if (!footer) return;
+
+  footer.innerHTML = `
+    <svg class="ouro-wave ouro-footer-wave ouro-wave-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path class="ouro-footer-wave-back" d="M0,52 C180,22 360,86 540,54 C720,24 900,90 1080,56 C1260,26 1380,76 1440,46 L1440,120 L0,120 Z"></path>
+      <path d="M0,60 C240,100 480,20 720,60 C960,100 1200,20 1440,60 L1440,120 L0,120 Z" style="fill:var(--ouro-footer-bg)"></path>
+    </svg>
+    <div class="ouro-container ouro-footer-content">
+      <div class="ouro-footer-grid">
+        <div class="ouro-footer-brand">
+          <a class="ouro-footer-logo" href="index.html"><img src="assets/tidestack-logo.svg" alt="潮汐栈 TideStack" width="28" height="28"><span data-i18n="footer-brand-title">潮汐栈</span></a>
+          <p data-i18n="footer-brand-copy">以业务语义为中心，让 AI 与开发者协同构建企业应用。</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer-product-title">产品</h2>
+          <ul>
+            <li><a href="features.html" data-i18n="nav-features">特性</a></li>
+            <li><a href="architecture.html" data-i18n="footer-product-architecture">架构</a></li>
+            <li><a href="roadmap.html" data-i18n="footer-product-roadmap">路线图</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer-dev-title">开发者</h2>
+          <ul>
+            <li><a href="https://docs.tidestack.dev/" data-i18n="footer-dev-docs">文档</a></li>
+            <li><a href="community.html" data-i18n="community-title">社区与社群</a></li>
+            <li><a href="https://github.com/TideStack-Forge" target="_blank" rel="noopener noreferrer" data-i18n="footer-dev-github">GitHub</a></li>
+            <li><a href="https://plugins.jetbrains.com/plugin/33463-tidestack-develop" data-i18n="footer-dev-jetbrains">JetBrains 插件</a></li>
+            <li><a href="https://marketplace.visualstudio.com/items?itemName=TideStackForge.develop" data-i18n="footer-dev-vscode">VS Code 插件</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer-contact-title">商业合作</h2>
+          <p data-i18n="footer-contact-copy">讨论平台使用、培训与项目支持。</p>
+          <a class="ouro-footer-contact" href="contact.html#inquiry" data-i18n="footer-contact-link">聊聊您的需求</a>
+        </div>
+      </div>
+      <div class="ouro-footer-bottom"><p data-i18n="footer-copyright">© 2026 潮汐栈 TideStack. 保留所有权利。</p></div>
+    </div>`;
+}
+
+function setContactState(form, state) {
+  const status = form.querySelector('[data-contact-status]');
+  const submit = form.querySelector('[data-contact-submit]');
+  const text = translations[getCurrentLocale()].text;
+  status.dataset.state = state;
+  status.dataset.i18n = `contact-status-${state}`;
+  status.textContent = text[status.dataset.i18n];
+  const buttonState = state === 'preparing' || state === 'sending' ? state : 'ready';
+  submit.dataset.i18n = `contact-submit-${buttonState}`;
+  submit.textContent = text[submit.dataset.i18n];
+  submit.disabled = state === 'preparing' || state === 'sending';
+  form.setAttribute('aria-busy', String(state === 'sending'));
+}
+
+function bindContactForm() {
+  const form = document.querySelector('[data-contact-form]');
+  if (!form) return;
+
+  const accessKey = window.tidestackContactConfig?.accessKey?.trim();
+  const fields = form.querySelector('[data-contact-fields]');
+  const email = form.elements.namedItem('email');
+  const message = form.elements.namedItem('message');
+  let sending = false;
+  fields.disabled = !accessKey;
+  setContactState(form, accessKey ? 'ready' : 'preparing');
+  message.addEventListener('input', () => message.setCustomValidity(''));
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (!accessKey) {
+      setContactState(form, 'preparing');
+      return;
+    }
+    if (sending) return;
+
+    email.value = email.value.trim();
+    message.setCustomValidity(message.value.trim() ? '' : translations[getCurrentLocale()].text['contact-message-required']);
+    if (!form.reportValidity()) return;
+    if (form.elements.namedItem('botcheck').checked) {
+      setContactState(form, 'error');
+      return;
+    }
+
+    const payload = {
+      access_key: accessKey,
+      email: email.value,
+      name: form.elements.namedItem('name').value.trim(),
+      company: form.elements.namedItem('company').value.trim(),
+      message: message.value.trim(),
+      subject: 'TideStack website inquiry',
+      from_name: 'TideStack website',
+      botcheck: false,
+    };
+    sending = true;
+    fields.disabled = true;
+    setContactState(form, 'sending');
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 20000);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload),
+        signal: controller.signal,
+      });
+      if (!response.ok) throw new Error('Submission not confirmed');
+      const result = await response.json();
+      if (result?.success !== true) throw new Error('Submission not confirmed');
+      form.reset();
+      setContactState(form, 'success');
+    } catch {
+      setContactState(form, 'error');
+    } finally {
+      window.clearTimeout(timeout);
+      sending = false;
+      fields.disabled = false;
+    }
+  });
+}
+
+const COMMUNITY_CONFIG_URL = 'community-config.json';
+
+function parseCommunityTime(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+08:00$/.test(value)) return NaN;
+  const timestamp = Date.parse(value);
+  if (!Number.isFinite(timestamp)) return NaN;
+  const beijing = new Date(timestamp + 8 * 60 * 60 * 1000).toISOString().slice(0, 19);
+  return beijing === value.slice(0, 19) ? timestamp : NaN;
+}
+
+function getCommunityState(config, now) {
+  if (!config || config.enabled !== true) return {status: 'empty'};
+  const expiresAt = parseCommunityTime(config.expiresAt);
+  const validImage = typeof config.qrImage === 'string' && /^assets\/community\/[a-zA-Z0-9._-]+\.(?:png|jpe?g|webp)$/.test(config.qrImage);
+  if (!validImage || !Number.isFinite(expiresAt)) {
+    return {status: 'updating'};
+  }
+  if (now >= expiresAt) return {status: 'expired'};
+  return {status: 'active', expiresAt};
+}
+
+async function initializeCommunityPage(page) {
+  const image = page.querySelector('[data-community-image]');
+  const expiry = page.querySelector('[data-community-expiry]');
+  const fullImage = page.querySelector('[data-community-full]');
+  const panels = [...page.querySelectorAll('[data-community-panel]')];
+  let config;
+  let fetchFailed = false;
+  let imageFailed = false;
+  let timer;
+
+  function render() {
+    window.clearTimeout(timer);
+    const state = fetchFailed ? {status: 'updating'} : getCommunityState(config, Date.now());
+    let visibleStatus = state.status;
+    if (state.status === 'active') {
+      if (image.getAttribute('src') !== config.qrImage) {
+        imageFailed = false;
+        image.src = config.qrImage;
+      }
+      visibleStatus = imageFailed ? 'updating' : image.complete && image.naturalWidth > 0 ? 'active' : 'loading';
+      const locale = document.documentElement.dataset.locale === 'en' ? 'en-GB' : 'zh-CN';
+      expiry.dateTime = config.expiresAt;
+      const expiryDate = new Intl.DateTimeFormat(locale, {
+        timeZone: 'Asia/Shanghai',
+        year: 'numeric', month: 'long', day: 'numeric',
+      }).format(new Date(state.expiresAt));
+      expiry.textContent = translations[getCurrentLocale()].text['community-expiry-template'].replace('{date}', expiryDate);
+      fullImage.href = config.qrImage;
+      timer = window.setTimeout(render, Math.min(state.expiresAt - Date.now(), 2147483647));
+    } else {
+      image.removeAttribute('src');
+      fullImage.removeAttribute('href');
+    }
+    panels.forEach(panel => { panel.hidden = panel.dataset.communityPanel !== visibleStatus; });
+    page.dataset.communityState = visibleStatus;
+  }
+
+  image.addEventListener('load', render);
+  image.addEventListener('error', () => { imageFailed = true; render(); });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) render();
+  });
+  new MutationObserver(render).observe(document.documentElement, {attributes: true, attributeFilter: ['data-locale']});
+  window.addEventListener('pagehide', () => window.clearTimeout(timer));
+  window.addEventListener('pageshow', render);
+
+  try {
+    const response = await fetch(COMMUNITY_CONFIG_URL, {cache: 'no-store'});
+    if (!response.ok) throw new Error('Community configuration unavailable');
+    config = await response.json();
+  } catch (error) {
+    fetchFailed = true;
+  }
+  render();
 }
 
 function refreshIcons() {
@@ -1487,11 +1946,16 @@ function refreshIcons() {
 
 window.tidestackRefreshIcons = refreshIcons;
 
+mountSiteFooter();
+bindContactForm();
 bindPreferences();
 bindMobileMenu();
 setTheme(getInitialTheme());
 setLocale(getInitialLocale());
 refreshIcons();
+
+const communityPage = document.querySelector('[data-community-page]');
+if (communityPage) initializeCommunityPage(communityPage);
 
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const waves = Array.from(document.querySelectorAll('.ouro-wave:not(.ouro-footer-wave)'));

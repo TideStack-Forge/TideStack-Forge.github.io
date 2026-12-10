@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-locale="zh" data-page="community">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="查阅 AI+ 知识库，与开发者交流潮汐栈的使用与实践。">
+  <title>社区与社群 — 潮汐栈</title>
+  <link rel="icon" href="assets/tidestack-logo.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      const storageKey = 'tidestack-theme';
+      const root = document.documentElement;
+
+      try {
+        const storedTheme = window.localStorage.getItem(storageKey);
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : prefersDark ? 'dark' : 'light';
+        root.dataset.theme = theme;
+        root.classList.toggle('dark', theme === 'dark');
+        root.classList.toggle('light', theme === 'light');
+      } catch (error) {
+        const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        root.dataset.theme = theme;
+        root.classList.toggle('dark', theme === 'dark');
+        root.classList.toggle('light', theme === 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=20261210m">
+  <script src="site.js?v=20261210m" defer></script>
+  <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js" defer onload="window.tidestackRefreshIcons && window.tidestackRefreshIcons()"></script>
+</head>
+<body>
+  <nav class="ouro-top-nav fixed top-0 left-0 right-0 z-50 border-b" data-site-nav>
+    <div class="ouro-container flex items-center justify-between h-full">
+      <a href="index.html" class="flex items-center gap-3" data-dom-id="nav-logo">
+        <img src="assets/tidestack-logo.svg" alt="潮汐栈 TideStack" class="h-8 w-auto" style="filter: drop-shadow(0 1px 1px rgba(15, 23, 42, 0.06));">
+        <span class="font-semibold text-lg" style="color: var(--ouro-ink);" data-dom-id="nav-brand">潮汐栈</span>
+      </a>
+      <div class="ouro-desktop-nav items-center gap-6">
+        <a href="index.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-home" data-i18n="nav-home">首页</a>
+        <a href="architecture.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-architecture" data-i18n="nav-architecture">架构</a>
+        <a href="features.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-features" data-i18n="nav-features">特性</a>
+        <a href="roadmap.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-roadmap" data-i18n="nav-roadmap">路线图</a>
+        <a href="community.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink);" data-i18n="nav-community" aria-current="page">社区</a>
+        <a href="contact.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-pricing" data-i18n="nav-pricing">商业合作</a>
+      </div>
+      <div class="ouro-desktop-actions items-center gap-4">
+        <button type="button" class="ouro-icon-button" data-theme-toggle aria-label="切换到暗色模式" title="切换到暗色模式"><i data-lucide="moon" class="theme-icon theme-icon-dark w-4 h-4" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-light w-4 h-4" aria-hidden="true"></i></button>
+        <div class="ouro-locale-switch" role="group" aria-label="语言切换"><button type="button" class="ouro-locale-button" data-locale-option="zh" aria-pressed="true">中</button><button type="button" class="ouro-locale-button" data-locale-option="en" aria-pressed="false">EN</button></div>
+        <a href="https://docs.tidestack.dev/" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-docs" data-i18n="nav-docs">文档</a>
+        <a href="https://github.com/TideStack-Forge" target="_blank" rel="noopener noreferrer" class="ouro-nav-link text-sm font-medium inline-flex items-center gap-1" style="color: var(--ouro-ink-2);" data-dom-id="nav-github"><span class="nav-link-label">GitHub</span><i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i></a>
+        <a href="https://docs.tidestack.dev/docs/getting-started/" class="ouro-btn-primary text-sm" data-dom-id="nav-cta" data-i18n="nav-cta">快速开始</a>
+      </div>
+      <div class="ouro-mobile-actions" aria-label="移动端站点控制"><button type="button" class="ouro-icon-button" data-theme-toggle aria-label="切换到暗色模式" title="切换到暗色模式"><i data-lucide="moon" class="theme-icon theme-icon-dark w-4 h-4" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-light w-4 h-4" aria-hidden="true"></i></button><div class="ouro-locale-switch" role="group" aria-label="语言切换"><button type="button" class="ouro-locale-button" data-locale-option="zh" aria-pressed="true">中</button><button type="button" class="ouro-locale-button" data-locale-option="en" aria-pressed="false">EN</button></div><button type="button" class="ouro-mobile-menu-button" data-mobile-menu-toggle aria-controls="mobile-menu" aria-expanded="false" aria-label="打开导航菜单"><i data-lucide="menu" class="menu-icon-open w-5 h-5" aria-hidden="true"></i><i data-lucide="x" class="menu-icon-close w-5 h-5" aria-hidden="true"></i></button></div>
+    </div>
+    <div class="ouro-mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+      <div class="ouro-container">
+        <div class="ouro-mobile-menu-links"><a href="index.html" data-i18n="nav-home">首页</a><a href="architecture.html" data-i18n="nav-architecture">架构</a><a href="features.html" data-i18n="nav-features">特性</a><a href="roadmap.html" data-i18n="nav-roadmap">路线图</a><a href="community.html" data-i18n="nav-community" aria-current="page">社区</a><a href="contact.html" data-i18n="nav-pricing">商业合作</a></div>
+        <div class="ouro-mobile-menu-controls"><div class="ouro-mobile-menu-secondary-links"><a href="https://docs.tidestack.dev/" data-i18n="nav-docs">文档</a><a href="https://github.com/TideStack-Forge" target="_blank" rel="noopener noreferrer"><span>GitHub</span><i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i></a></div><a href="https://docs.tidestack.dev/docs/getting-started/" class="ouro-btn-primary text-sm" data-i18n="nav-cta">快速开始</a></div>
+      </div>
+    </div>
+  </nav>
+  <main class="ouro-detail-page ouro-community-page" data-community-page>
+    <div class="ouro-container">
+      <header class="ouro-detail-hero">
+        <h1 class="ouro-h1" data-i18n="community-title">社区与社群</h1>
+        <p class="ouro-body-lg" data-i18n="community-intro">查阅知识库，与开发者交流潮汐栈的使用与实践。</p>
+      </header>
+      <div class="ouro-community-grid">
+        <section class="ouro-community-card" aria-labelledby="community-knowledge-title">
+          <i data-lucide="book-open" class="ouro-community-icon" aria-hidden="true"></i>
+          <h2 id="community-knowledge-title" class="ouro-h3" data-i18n="community-knowledge-title">AI+ 知识库</h2>
+          <p data-i18n="community-knowledge-copy">查阅 AI 使用方法、提示词与工具实践。</p>
+          <a href="https://my.feishu.cn/wiki/wikcnHXiFRG03TnV5aIJIQ6DfGe" class="ouro-btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="community-knowledge-action">打开飞书知识库</a>
+        </section>
+        <section class="ouro-community-card" aria-labelledby="community-group-title">
+          <i data-lucide="messages-square" class="ouro-community-icon" aria-hidden="true"></i>
+          <h2 id="community-group-title" class="ouro-h3" data-i18n="community-group-title">微信交流群</h2>
+          <p class="ouro-community-group-name">AI+ 低代码 潮汐栈 TideStack</p>
+          <div data-community-panel="active" hidden>
+            <figure class="ouro-community-qr">
+              <img data-community-image width="528" height="528" alt="微信交流群二维码 / WeChat group QR code" data-i18n-aria-label="community-qr-alt">
+              <figcaption data-i18n="community-scan">使用微信扫码加入</figcaption>
+            </figure>
+            <p class="ouro-community-expiry"><time data-community-expiry></time></p>
+            <a data-community-full class="ouro-detail-link" target="_blank" rel="noopener noreferrer" data-i18n="community-full-image">查看二维码原图</a>
+          </div>
+          <div class="ouro-community-status" data-community-panel="loading" hidden><p data-i18n="community-loading">正在加载二维码。</p></div>
+          <div class="ouro-community-status" data-community-panel="empty" hidden><p data-i18n="community-empty">群二维码暂不可用，可通过商业合作表单联系。</p></div>
+          <div class="ouro-community-status" data-community-panel="updating"><p data-i18n="community-updating">群二维码待更新，可通过商业合作表单联系。</p></div>
+          <div class="ouro-community-status" data-community-panel="expired" hidden><p data-i18n="community-expired">群二维码已到期，可通过商业合作表单联系。</p></div>
+          <a class="ouro-detail-link ouro-community-contact" href="contact.html#inquiry" data-i18n="community-contact">联系与合作</a>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="ouro-shared-footer" data-site-footer></footer>
+</body>
+</html>
