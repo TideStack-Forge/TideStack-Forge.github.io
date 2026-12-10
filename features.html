@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="用业务模型组织数据、页面、接口、流程与权限，让模型、代码与 AI 协同构建应用，并持续积累可复用资产。">
+  <meta name="description" content="了解潮汐栈的业务对象建模、业务关系建模、逻辑流运行诊断，以及页面、审批、集成与权限能力。">
   <title>特性 — 潮汐栈</title>
   <link rel="icon" href="assets/tidestack-logo.svg" type="image/svg+xml">
   <script>
@@ -26,8 +26,8 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261115a">
-  <script src="site.js?v=20261115a" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261210m">
+  <script src="site.js?v=20261210m" defer></script>
   <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js" defer onload="window.tidestackRefreshIcons && window.tidestackRefreshIcons()"></script>
 </head>
 <body>
@@ -42,6 +42,8 @@
         <a href="architecture.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-architecture" data-i18n="nav-architecture">架构</a>
         <a href="features.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink);" data-dom-id="nav-features" data-i18n="nav-features" aria-current="page">特性</a>
         <a href="roadmap.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-roadmap" data-i18n="nav-roadmap">路线图</a>
+        <a href="community.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-i18n="nav-community">社区</a>
+        <a href="contact.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-pricing" data-i18n="nav-pricing">商业合作</a>
       </div>
       <div class="ouro-desktop-actions items-center gap-4">
         <button type="button" class="ouro-icon-button" data-theme-toggle aria-label="切换到暗色模式" title="切换到暗色模式"><i data-lucide="moon" class="theme-icon theme-icon-dark w-4 h-4" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-light w-4 h-4" aria-hidden="true"></i></button>
@@ -54,7 +56,7 @@
     </div>
     <div class="ouro-mobile-menu" id="mobile-menu" data-mobile-menu hidden>
       <div class="ouro-container">
-        <div class="ouro-mobile-menu-links"><a href="index.html" data-i18n="nav-home">首页</a><a href="architecture.html" data-i18n="nav-architecture">架构</a><a href="features.html" data-i18n="nav-features" aria-current="page">特性</a><a href="roadmap.html" data-i18n="nav-roadmap">路线图</a></div>
+        <div class="ouro-mobile-menu-links"><a href="index.html" data-i18n="nav-home">首页</a><a href="architecture.html" data-i18n="nav-architecture">架构</a><a href="features.html" data-i18n="nav-features" aria-current="page">特性</a><a href="roadmap.html" data-i18n="nav-roadmap">路线图</a><a href="community.html" data-i18n="nav-community">社区</a><a href="contact.html" data-i18n="nav-pricing">商业合作</a></div>
         <div class="ouro-mobile-menu-controls"><div class="ouro-mobile-menu-secondary-links"><a href="/dev-docs/" data-i18n="nav-docs">文档</a><a href="https://github.com/TideStack-Forge" target="_blank" rel="noopener noreferrer"><span>GitHub</span><i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i></a></div><a href="/dev-docs/docs/getting-started/" class="ouro-btn-primary text-sm" data-i18n="nav-cta">快速开始</a></div>
       </div>
     </div>
@@ -68,8 +70,10 @@
       </header>
       <nav class="ouro-detail-nav" aria-label="特性章节" data-i18n-aria-label="feat-contents-label">
         <a data-i18n="feat-nav-feat-models" href="#feat-models">业务与数据</a>
+        <a data-i18n="feat-nav-feat-modeling" href="#feat-visual-modeling">可视化建模</a>
         <a data-i18n="feat-nav-feat-pages" href="#feat-pages">界面与交互</a>
         <a data-i18n="feat-nav-feat-flows" href="#feat-flows">逻辑流</a>
+        <a data-i18n="feat-nav-feat-flow-diagnostics" href="#feat-flow-diagnostics">运行诊断</a>
         <a data-i18n="feat-nav-feat-approval" href="#feat-approval">审批流</a>
         <a data-i18n="feat-nav-feat-integration" href="#feat-integration">集成与自动化</a>
         <a data-i18n="feat-nav-feat-feedback" href="#feat-feedback">通知与实时反馈</a>
@@ -79,21 +83,11 @@
       </nav>
       <section class="ouro-detail-section" id="feat-models" aria-labelledby="feat-models-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">01</span>
           <div>
             <h2 data-i18n="feat-models-title" id="feat-models-title">定义业务对象，连起字段、关系和操作</h2>
             <p data-i18n="feat-models-intro">从订单、客户、合同等业务对象开始，在一处维护字段含义、对象关系、页面视图、业务动作和访问规则。</p>
           </div>
         </header>
-        <figure class="ouro-detail-figure ouro-product-shot" aria-labelledby="feat-models-figure-caption">
-          <a class="ouro-figure-image" href="assets/handbook/business-model.png?v=20261208c" target="_blank" rel="noopener noreferrer" aria-labelledby="feat-models-figure-caption">
-            <img src="assets/handbook/business-model.png?v=20261208c" alt="" width="1920" height="1080" loading="lazy" decoding="async">
-          </a>
-          <figcaption id="feat-models-figure-caption">
-            <span data-i18n="feat-models-figure-caption">业务模型编辑器：配置字段、类型、校验与对象关系</span>
-            <a data-i18n="feat-models-figure-open" href="assets/handbook/business-model.png?v=20261208c" target="_blank" rel="noopener noreferrer">查看完整界面</a>
-          </figcaption>
-        </figure>
         <div class="ouro-detail-grid">
           <article class="ouro-detail-card">
             <h3 data-i18n="feat-models-card-0-title">字段与关系</h3>
@@ -108,11 +102,76 @@
             <p data-i18n="feat-models-card-2-body">把提交订单、审核、取消等操作定义为动作，绑定逻辑流或后端实现；用事件记录审核通过等事实，供后续订阅处理。</p>
           </article>
         </div>
-        <a data-i18n="feat-models-doc" class="ouro-detail-link" href="/dev-docs/docs/guide/tutorial/business-model/develop-business-model/">查看业务模型建模步骤 →</a>
+        <a data-i18n="feat-models-doc" class="ouro-detail-link" href="/dev-docs/docs/guide/tutorial/business-model/develop-business-model/">查看业务对象建模指南 →</a>
+      </section>
+      <section class="ouro-detail-section ouro-visual-modeling" id="feat-visual-modeling" aria-labelledby="feat-visual-modeling-title">
+        <header class="ouro-detail-heading">
+          <div>
+            <h2 id="feat-visual-modeling-title" data-i18n="feat-visual-modeling-title">可视化建模</h2>
+            <p data-i18n="feat-visual-modeling-intro">先定义客户、订单、商品等业务对象，再梳理它们之间的关系。</p>
+          </div>
+        </header>
+        <section class="ouro-detail-subsection" id="feat-model-editor" aria-labelledby="feat-model-editor-title">
+          <header class="ouro-detail-heading">
+            <div>
+              <h3 data-i18n="feat-model-editor-title" id="feat-model-editor-title">业务对象建模</h3>
+              <p data-i18n="feat-model-editor-intro">在可视化界面中配置字段、对象关系与页面视图。经典编辑与可视化编辑共用同一份正式模型，已有定义可以沿原有方式继续维护。</p>
+            </div>
+          </header>
+          <figure class="ouro-detail-figure ouro-product-shot" aria-labelledby="visual-model-editor-caption">
+            <a class="ouro-figure-image" href="assets/handbook/visual-editor.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-labelledby="visual-model-editor-description">
+              <img src="assets/handbook/visual-editor.png?v=20261209d" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+            </a>
+            <figcaption id="visual-model-editor-caption">
+              <span id="visual-model-editor-description" data-i18n="feat-model-editor-figure-caption">业务对象建模</span>
+              <a class="ouro-btn-secondary ouro-image-open" data-i18n="feat-image-open" href="assets/handbook/visual-editor.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-describedby="visual-model-editor-description">查看高清原图</a>
+            </figcaption>
+          </figure>
+          <div class="ouro-detail-grid ouro-detail-grid-pairs">
+            <article class="ouro-detail-card">
+              <h4 data-i18n="feat-model-editor-definition-title">同一份模型定义</h4>
+              <p data-i18n="feat-model-editor-definition-body">两种编辑方式承载相同的正式模型。打开编辑器只读取定义，涉及关联资源或语义取舍时，由开发者明确确认。</p>
+            </article>
+            <article class="ouro-detail-card">
+              <h4 data-i18n="feat-model-editor-save-title">保存与提交</h4>
+              <p data-i18n="feat-model-editor-save-body">保存写入工作区中的模型文件，提交再将选定的变更纳入版本记录。模型及关联资源的待提交变更可以一并核对。</p>
+            </article>
+          </div>
+        </section>
+        <section class="ouro-detail-subsection" id="feat-modeling" aria-labelledby="feat-modeling-title">
+          <header class="ouro-detail-heading">
+            <div>
+              <h3 data-i18n="feat-modeling-title" id="feat-modeling-title">业务关系建模</h3>
+              <p data-i18n="feat-modeling-intro">在业务模型的列表与可视化标签页间切换，从全局关系图理解业务对象，再按模块分组和视图聚焦需要处理的模型。</p>
+            </div>
+          </header>
+          <figure class="ouro-detail-figure ouro-product-shot" aria-labelledby="relationship-canvas-caption">
+            <a class="ouro-figure-image" href="assets/handbook/relationship-canvas.png?v=20261210e" target="_blank" rel="noopener noreferrer" aria-labelledby="relationship-canvas-description">
+              <img src="assets/handbook/relationship-canvas.png?v=20261210e" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+            </a>
+            <figcaption id="relationship-canvas-caption">
+              <span id="relationship-canvas-description" data-i18n="feat-modeling-figure-caption">可视化建模</span>
+              <a class="ouro-btn-secondary ouro-image-open" data-i18n="feat-image-open" href="assets/handbook/relationship-canvas.png?v=20261210e" target="_blank" rel="noopener noreferrer" aria-describedby="relationship-canvas-description">查看高清原图</a>
+            </figcaption>
+          </figure>
+          <div class="ouro-detail-grid">
+            <article class="ouro-detail-card">
+              <h4 data-i18n="feat-modeling-relations-title">模型关系</h4>
+              <p data-i18n="feat-modeling-relations-body">把模型加入画布，查看对象间已有的关联。通过搜索、详情和直接关系检查，从总览进入具体模型编辑。</p>
+            </article>
+            <article class="ouro-detail-card">
+              <h4 data-i18n="feat-modeling-views-title">模块与视图</h4>
+              <p data-i18n="feat-modeling-views-body">按模块分组查看模型，为不同业务关注点维护独立视图。自由布局和分组布局分别保存，便于在总览与局部关系间切换。</p>
+            </article>
+            <article class="ouro-detail-card">
+              <h4 data-i18n="feat-modeling-collaboration-title">工作区协作</h4>
+              <p data-i18n="feat-modeling-collaboration-body">在同一开发工作区同步画布操作，布局和视图通过应用版本控制维护。完整多人流程仍在验证中。</p>
+            </article>
+          </div>
+        </section>
       </section>
       <section class="ouro-detail-section" id="feat-pages" aria-labelledby="feat-pages-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">02</span>
           <div>
             <h2 data-i18n="feat-pages-title" id="feat-pages-title">从标准表单，到专用业务工作台</h2>
             <p data-i18n="feat-pages-intro">简单页面通过配置完成，需要调整结构时编辑 UI Schema，复杂交互再使用组件或独立页面扩展。</p>
@@ -145,21 +204,11 @@
       </section>
       <section class="ouro-detail-section" id="feat-flows" aria-labelledby="feat-flows-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">03</span>
           <div>
             <h2 data-i18n="feat-flows-title" id="feat-flows-title">逻辑流：编排机器执行的业务步骤</h2>
             <p data-i18n="feat-flows-intro">用节点与连线组织数据读取、校验、计算和接口调用，按条件分支完成一次自动处理。适用于保存前校验、金额计算、数据转换和系统同步。</p>
           </div>
         </header>
-        <figure class="ouro-detail-figure ouro-product-shot" aria-labelledby="feat-flows-figure-caption">
-          <a class="ouro-figure-image" href="assets/handbook/logicflow-editor.png?v=20261208c" target="_blank" rel="noopener noreferrer" aria-labelledby="feat-flows-figure-caption">
-            <img src="assets/handbook/logicflow-editor.png?v=20261208c" alt="" width="1920" height="1080" loading="lazy" decoding="async">
-          </a>
-          <figcaption id="feat-flows-figure-caption">
-            <span data-i18n="feat-flows-figure-caption">逻辑流编辑器：编排节点、连线、输入输出与业务处理</span>
-            <a data-i18n="feat-flows-figure-open" href="assets/handbook/logicflow-editor.png?v=20261208c" target="_blank" rel="noopener noreferrer">查看完整界面</a>
-          </figcaption>
-        </figure>
         <div class="ouro-detail-grid">
           <article class="ouro-detail-card">
             <h3 data-i18n="feat-flows-card-0-title">节点与条件分支</h3>
@@ -170,15 +219,83 @@
             <p data-i18n="feat-flows-card-1-body">表达式处理默认值和短计算，脚本完成局部计算与分支；需要专用算法或协议时，注册自定义节点或调用代码实现。</p>
           </article>
           <article class="ouro-detail-card">
-            <h3 data-i18n="feat-flows-card-2-title">调用与调试</h3>
-            <p data-i18n="feat-flows-card-2-body">逻辑流可作为业务动作或 WebAPI 的实现，也可由计划任务或消息消费者调用。通过调试会话检查节点输入输出，定位失败步骤。</p>
+            <h3 data-i18n="feat-flows-card-2-title">调用入口</h3>
+            <p data-i18n="feat-flows-card-2-body">逻辑流可作为业务动作或 WebAPI 的实现，也可由计划任务或消息消费者调用。</p>
           </article>
         </div>
         <a data-i18n="feat-flows-doc" class="ouro-detail-link" href="/dev-docs/docs/low-code/workflow-rules-and-automation">了解规则、脚本与逻辑流 →</a>
       </section>
+      <section class="ouro-detail-section ouro-feature-highlight" id="feat-flow-diagnostics" aria-labelledby="feat-flow-diagnostics-title">
+        <header class="ouro-detail-heading">
+          <div>
+            <h2 data-i18n="feat-flow-diagnostics-title" id="feat-flow-diagnostics-title">逻辑流可视化诊断</h2>
+            <p data-i18n="feat-flow-diagnostics-intro">在原编辑画布中查看真实执行路径，结合节点输入输出和异常详情定位问题。</p>
+          </div>
+        </header>
+        <p class="ouro-feature-scope" data-i18n="feat-flow-diagnostics-scope">当前验证范围为本地平台中的测试应用，目标生产环境验证仍待完成。</p>
+        <p class="ouro-feature-image-note" data-i18n="feat-flow-diagnostics-image-note">各图组展示独立执行示例。窄屏可横向滑动图片，查看路径及节点细节，也可打开完整高清图。</p>
+        <section class="ouro-diagnostic-group" aria-labelledby="logicflow-normal-title">
+          <h3 id="logicflow-normal-title" data-i18n="feat-flow-diagnostics-normal-group">正常执行</h3>
+          <figure class="ouro-detail-figure ouro-diagnostic-figure ouro-diagnostic-path" aria-labelledby="logicflow-execution-path-caption">
+            <a class="ouro-figure-image ouro-diagnostic-image" href="assets/handbook/online-debug-success-full.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-labelledby="logicflow-execution-path-description" tabindex="0">
+              <img src="assets/handbook/online-debug-success-path.png?v=20261210d" alt="" width="1600" height="150" loading="lazy" decoding="async">
+            </a>
+            <figcaption id="logicflow-execution-path-caption">
+              <span id="logicflow-execution-path-description" data-i18n="feat-flow-diagnostics-figure-caption">正常执行路径</span>
+              <a class="ouro-btn-secondary ouro-image-open" data-i18n="feat-image-open" href="assets/handbook/online-debug-success-full.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-describedby="logicflow-execution-path-description">查看高清原图</a>
+            </figcaption>
+          </figure>
+          <div class="ouro-diagnostic-copy">
+            <p data-i18n="feat-flow-diagnostics-path-body">进入只读诊断后，画布保留当前缩放与位置，同时标出实际经过的连线。执行记录与路径对应，便于理解分支选择。</p>
+          </div>
+        </section>
+        <section class="ouro-diagnostic-group" aria-labelledby="logicflow-io-title">
+          <h3 id="logicflow-io-title" data-i18n="feat-flow-diagnostics-node-title">节点输入输出</h3>
+          <div class="ouro-diagnostic-detail">
+            <figure class="ouro-detail-figure ouro-diagnostic-figure" aria-labelledby="logicflow-node-detail-caption">
+              <a class="ouro-figure-image ouro-diagnostic-image" href="assets/handbook/formal-json-normal.png?v=20261210f" target="_blank" rel="noopener noreferrer" aria-labelledby="logicflow-node-detail-description" tabindex="0">
+                <img src="assets/handbook/node-input-output-colored.png?v=20261210f" alt="" width="450" height="550" loading="lazy" decoding="async">
+              </a>
+              <figcaption id="logicflow-node-detail-caption">
+                <span id="logicflow-node-detail-description" data-i18n="feat-flow-diagnostics-node-caption">节点输入输出</span>
+                <a class="ouro-btn-secondary ouro-image-open" data-i18n="feat-image-open" href="assets/handbook/formal-json-normal.png?v=20261210f" target="_blank" rel="noopener noreferrer" aria-describedby="logicflow-node-detail-description">查看高清原图</a>
+              </figcaption>
+            </figure>
+            <div class="ouro-diagnostic-copy">
+              <p data-i18n="feat-flow-diagnostics-node-body">在节点详情中查看带语法高亮的 JSON 输入与输出，核对字段和值，追踪本次执行的数据变化。</p>
+            </div>
+          </div>
+        </section>
+        <section class="ouro-diagnostic-group" aria-labelledby="logicflow-error-title">
+          <h3 id="logicflow-error-title" data-i18n="feat-flow-diagnostics-error-group">异常执行</h3>
+          <figure class="ouro-detail-figure ouro-diagnostic-figure ouro-diagnostic-path" aria-labelledby="logicflow-exception-path-caption">
+            <a class="ouro-figure-image ouro-diagnostic-image" href="assets/handbook/online-debug-error-full.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-labelledby="logicflow-exception-path-description" tabindex="0">
+              <img src="assets/handbook/online-debug-error-path.png?v=20261210d" alt="" width="1600" height="150" loading="lazy" decoding="async">
+            </a>
+            <figcaption id="logicflow-exception-path-caption">
+              <span id="logicflow-exception-path-description" data-i18n="feat-flow-diagnostics-error-caption">异常定位</span>
+              <a class="ouro-btn-secondary ouro-image-open" data-i18n="feat-image-open" href="assets/handbook/online-debug-error-full.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-describedby="logicflow-exception-path-description">查看高清原图</a>
+            </figcaption>
+          </figure>
+          <div class="ouro-diagnostic-detail">
+          <figure class="ouro-detail-figure ouro-diagnostic-figure" aria-labelledby="logicflow-exception-detail-caption">
+            <a class="ouro-figure-image ouro-diagnostic-image" href="assets/handbook/online-debug-error-full.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-labelledby="logicflow-exception-detail-description" tabindex="0">
+              <img src="assets/handbook/online-debug-error-details.png?v=20261210d" alt="" width="450" height="400" loading="lazy" decoding="async">
+            </a>
+            <figcaption id="logicflow-exception-detail-caption">
+              <span id="logicflow-exception-detail-description" data-i18n="feat-flow-diagnostics-error-detail-caption">错误详情</span>
+              <a class="ouro-btn-secondary ouro-image-open" data-i18n="feat-image-open" href="assets/handbook/online-debug-error-full.png?v=20261209d" target="_blank" rel="noopener noreferrer" aria-describedby="logicflow-exception-detail-description">查看高清原图</a>
+            </figcaption>
+          </figure>
+            <div class="ouro-diagnostic-copy">
+              <h4 data-i18n="feat-flow-diagnostics-error-title">异常定位与详情</h4>
+              <p data-i18n="feat-flow-diagnostics-error-body">从失败节点查看异常原因与调用堆栈，将错误详情和执行位置对应起来，缩小排查范围。</p>
+            </div>
+          </div>
+        </section>
+      </section>
       <section class="ouro-detail-section" id="feat-approval" aria-labelledby="feat-approval-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">04</span>
           <div>
             <h2 data-i18n="feat-approval-title" id="feat-approval-title">审批流：组织人员参与的申请与流转</h2>
             <p data-i18n="feat-approval-intro">将流程绑定到业务模型，以该模型的表单和数据作为申请对象，明确由谁处理、可以执行哪些审批动作，以及满足什么条件后进入下一步。</p>
@@ -211,7 +328,6 @@
       </section>
       <section class="ouro-detail-section" id="feat-integration" aria-labelledby="feat-integration-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">05</span>
           <div>
             <h2 data-i18n="feat-integration-title" id="feat-integration-title">对接已有系统，处理异步与周期工作</h2>
             <p data-i18n="feat-integration-intro">把数据库、HTTP 接口、消息和调度接入业务处理链路。同步 ERP、定期汇总或后台处理，都有对应的配置与扩展入口。</p>
@@ -239,7 +355,6 @@
       </section>
       <section class="ouro-detail-section" id="feat-feedback" aria-labelledby="feat-feedback-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">06</span>
           <div>
             <h2 data-i18n="feat-feedback-title" id="feat-feedback-title">把待办、结果与状态变化传达给用户</h2>
             <p data-i18n="feat-feedback-intro">业务处理完成或需要人员参与时，通过通知触达相关人员；在线页面需要及时展示变化时，通过实时通道接收状态并更新界面。</p>
@@ -260,7 +375,6 @@
       </section>
       <section class="ouro-detail-section" id="feat-permissions" aria-labelledby="feat-permissions-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">07</span>
           <div>
             <h2 data-i18n="feat-permissions-title" id="feat-permissions-title">从入口到字段，配置业务访问范围</h2>
             <p data-i18n="feat-permissions-intro">角色、岗位和组织定义人员职责，权限项约束菜单、页面和接口，数据规则继续约束能看到哪些记录、哪些字段。</p>
@@ -296,21 +410,11 @@
       </section>
       <section class="ouro-detail-section" id="feat-development" aria-labelledby="feat-development-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">08</span>
           <div>
             <h2 data-i18n="feat-development-title" id="feat-development-title">模型、代码与 AI，在同一应用中协作</h2>
             <p data-i18n="feat-development-intro">可视化编辑保存模型定义，代码扩展补充专用实现，AI 根据模型与文档辅助开发。应用工作区、测试实例和版本管理连接这些成果。</p>
           </div>
         </header>
-        <figure class="ouro-detail-figure ouro-product-shot" aria-labelledby="feat-development-figure-caption">
-          <a class="ouro-figure-image" href="assets/handbook/app-workspace.png?v=20261208c" target="_blank" rel="noopener noreferrer" aria-labelledby="feat-development-figure-caption">
-            <img src="assets/handbook/app-workspace.png?v=20261208c" alt="" width="1920" height="1080" loading="lazy" decoding="async">
-          </a>
-          <figcaption id="feat-development-figure-caption">
-            <span data-i18n="feat-development-figure-caption">应用开发工作区：模型关系、开发入口、运行工具栏与最近修改</span>
-            <a data-i18n="feat-development-figure-open" href="assets/handbook/app-workspace.png?v=20261208c" target="_blank" rel="noopener noreferrer">查看完整界面</a>
-          </figcaption>
-        </figure>
         <div class="ouro-detail-grid">
           <article class="ouro-detail-card">
             <h3 data-i18n="feat-development-card-0-title">沿用工程工具</h3>
@@ -329,7 +433,6 @@
       </section>
       <section class="ouro-detail-section" id="feat-example" aria-labelledby="feat-example-title">
         <header class="ouro-detail-heading">
-          <span class="ouro-detail-number" aria-hidden="true">09</span>
           <div>
             <h2 data-i18n="feat-example-title" id="feat-example-title">把能力串起来：一个订单审核应用</h2>
             <p data-i18n="feat-example-intro">以下是组合示例：销售录入订单，主管审核，审核通过后同步 ERP，调度人员在专用工作台安排交付。</p>
@@ -380,5 +483,6 @@
       </div>
     </div>
   </main>
+  <footer class="ouro-shared-footer" data-site-footer></footer>
 </body>
 </html>

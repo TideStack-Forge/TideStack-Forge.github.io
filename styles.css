@@ -2097,7 +2097,7 @@ body {
       background: color-mix(in srgb, var(--roadmap-accent) 8%, var(--ouro-surface));
     }
 
-    .ouro-roadmap-content h4 {
+    .ouro-roadmap-content :is(h4, h5) {
       margin-bottom: var(--ouro-space-2);
       color: var(--ouro-ink);
       font-size: 16px;
@@ -2119,7 +2119,7 @@ body {
       --roadmap-node-padding: var(--ouro-space-6);
     }
 
-    .ouro-roadmap-major .ouro-roadmap-content h4 {
+    .ouro-roadmap-major .ouro-roadmap-content :is(h4, h5) {
       font-size: 20px;
     }
 
@@ -2128,16 +2128,93 @@ body {
     }
 
     .ouro-roadmap-year[data-year="future"] {
+      position: relative;
+      z-index: 2;
+      grid-template-columns: minmax(0, 1fr);
       background: color-mix(in srgb, var(--roadmap-accent) 12%, var(--ouro-surface));
     }
 
+    .ouro-roadmap-year[data-year="future"] .ouro-roadmap-year-heading {
+      position: static;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--ouro-space-3) var(--ouro-space-5);
+      padding: var(--ouro-space-6);
+    }
+
     .ouro-roadmap-year[data-year="future"] .ouro-roadmap-year-heading h3 {
+      margin-bottom: 0;
       font-size: 40px;
       letter-spacing: -0.03em;
     }
 
-    .ouro-roadmap-future::before {
-      background: color-mix(in srgb, var(--roadmap-accent) 12%, var(--ouro-surface));
+    .ouro-roadmap-year[data-year="future"] .ouro-roadmap-year-heading p {
+      max-width: none;
+    }
+
+    .ouro-roadmap-directions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--ouro-space-7);
+      min-width: 0;
+      padding: 0 var(--ouro-space-6) var(--ouro-space-6);
+    }
+
+    .ouro-roadmap-direction {
+      --roadmap-accent: #078b9c;
+      min-width: 0;
+    }
+
+    .ouro-roadmap-direction[data-track="ai"] {
+      --roadmap-accent: #5369b5;
+    }
+
+    .ouro-roadmap-direction-title {
+      margin: 0;
+      color: color-mix(in srgb, var(--roadmap-accent) 68%, var(--ouro-ink));
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .ouro-roadmap-direction-summary {
+      min-height: 3.5em;
+      margin: var(--ouro-space-2) 0 var(--ouro-space-5);
+      color: var(--ouro-ink-2);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .ouro-roadmap-direction .ouro-roadmap-milestones {
+      padding: 0 0 0 var(--ouro-space-6);
+    }
+
+    .ouro-roadmap-direction .ouro-roadmap-milestones::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 4px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: color-mix(in srgb, var(--roadmap-accent) 40%, transparent);
+    }
+
+    .ouro-roadmap-direction .ouro-roadmap-milestone {
+      --roadmap-dot-size: 10px;
+      --roadmap-node-padding: var(--ouro-space-5);
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--ouro-space-1);
+    }
+
+    .ouro-roadmap-direction .ouro-roadmap-major {
+      --roadmap-dot-size: 14px;
+    }
+
+    .ouro-roadmap-direction .ouro-roadmap-milestone::before {
+      inset-inline-start: calc(4px - var(--ouro-space-6) - var(--roadmap-dot-size) / 2);
+      background: var(--roadmap-accent);
       box-shadow: 0 0 0 5px color-mix(in srgb, var(--roadmap-accent) 12%, var(--ouro-surface));
     }
 
@@ -2205,7 +2282,7 @@ body {
         --roadmap-node-padding: var(--ouro-space-5);
       }
 
-      .ouro-roadmap-major .ouro-roadmap-content h4 {
+      .ouro-roadmap-major .ouro-roadmap-content :is(h4, h5) {
         font-size: 18px;
       }
 
@@ -2281,6 +2358,32 @@ body {
       margin-bottom: var(--ouro-space-6);
     }
 
+    .ouro-detail-subsection {
+      padding-top: var(--ouro-space-5);
+      scroll-margin-top: calc(var(--ouro-hero-top) + var(--ouro-space-5));
+    }
+
+    .ouro-detail-subsection + .ouro-detail-subsection {
+      margin-top: var(--ouro-space-7);
+      padding-top: var(--ouro-space-7);
+      border-top: 1px solid var(--ouro-line);
+    }
+
+    .ouro-detail-subsection > .ouro-detail-heading h3 {
+      margin-bottom: var(--ouro-space-3);
+      color: var(--ouro-ink);
+      font-size: clamp(22px, 2.2vw, 28px);
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .ouro-detail-subsection .ouro-detail-card h4 {
+      margin-bottom: var(--ouro-space-3);
+      font-size: 18px;
+      line-height: 1.5;
+      font-weight: 600;
+    }
+
     .ouro-detail-number {
       flex: 0 0 auto;
       padding-top: 3px;
@@ -2345,6 +2448,148 @@ body {
     .ouro-detail-figure figcaption a {
       flex-shrink: 0;
       color: var(--ouro-primary);
+    }
+
+    .ouro-capability-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--ouro-space-3) var(--ouro-space-6);
+      margin-top: var(--ouro-space-6);
+    }
+
+    .ouro-feature-highlight {
+      margin-top: var(--ouro-space-8);
+      padding: var(--ouro-space-6);
+      border: 1px solid color-mix(in srgb, var(--ouro-primary) 28%, var(--ouro-line));
+      border-radius: 20px;
+      background: color-mix(in srgb, var(--ouro-primary) 5%, var(--ouro-surface));
+    }
+
+    .ouro-feature-scope {
+      margin: 0 0 var(--ouro-space-6);
+      padding-inline-start: var(--ouro-space-4);
+      border-inline-start: 3px solid var(--ouro-primary);
+      color: var(--ouro-ink-2);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .ouro-detail-figure .ouro-image-open {
+      max-width: 100%;
+      color: var(--ouro-ink);
+      font-weight: 600;
+      white-space: normal;
+    }
+
+    .ouro-feature-image-note {
+      margin: calc(-1 * var(--ouro-space-4)) 0 var(--ouro-space-5);
+      color: var(--ouro-ink-2);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .ouro-feature-highlight .ouro-detail-grid {
+      margin-bottom: var(--ouro-space-6);
+    }
+
+    .ouro-feature-highlight > :last-child {
+      margin-bottom: 0;
+    }
+
+    .ouro-diagnostic-group {
+      margin-top: var(--ouro-space-7);
+    }
+
+    .ouro-diagnostic-group + .ouro-diagnostic-group {
+      padding-top: var(--ouro-space-7);
+      border-top: 1px solid var(--ouro-line);
+    }
+
+    .ouro-diagnostic-group > h3 {
+      margin-bottom: var(--ouro-space-4);
+      font-size: 22px;
+      line-height: 1.4;
+    }
+
+    .ouro-diagnostic-figure {
+      min-width: 0;
+      margin: 0;
+    }
+
+    .ouro-diagnostic-figure .ouro-diagnostic-image {
+      display: block;
+      padding: 0;
+      overflow-x: auto;
+      background: #fff;
+    }
+
+    .ouro-diagnostic-image img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: none;
+    }
+
+    .ouro-diagnostic-detail {
+      display: grid;
+      grid-template-columns: minmax(0, 450px) minmax(0, 1fr);
+      gap: var(--ouro-space-6);
+      align-items: start;
+      margin-top: var(--ouro-space-5);
+    }
+
+    .ouro-diagnostic-copy h4 {
+      margin-bottom: var(--ouro-space-2);
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .ouro-diagnostic-copy p {
+      margin-bottom: var(--ouro-space-5);
+      color: var(--ouro-ink-2);
+      line-height: 1.8;
+    }
+
+    @media (max-width: 767px) {
+      .ouro-diagnostic-detail {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .ouro-diagnostic-image img {
+        width: 450px;
+      }
+
+      .ouro-diagnostic-path .ouro-diagnostic-image img {
+        width: 1280px;
+      }
+    }
+
+    @media (max-width: 959px) {
+      .ouro-roadmap-directions {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--ouro-space-6);
+        padding: 0 var(--ouro-space-5) var(--ouro-space-5);
+      }
+
+      .ouro-roadmap-year[data-year="future"] .ouro-roadmap-year-heading {
+        padding: var(--ouro-space-6) var(--ouro-space-5);
+      }
+
+      .ouro-roadmap-direction + .ouro-roadmap-direction {
+        border-top: 1px solid var(--ouro-line);
+        padding-top: var(--ouro-space-6);
+      }
+
+      .ouro-roadmap-direction-summary {
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 639px) {
+      .ouro-feature-highlight {
+        padding: var(--ouro-space-4);
+      }
     }
 
     .ouro-detail-grid {
@@ -2704,7 +2949,7 @@ body {
       width: 100%;
     }
 
-    @media (max-width: 1023px) {
+    @media (max-width: 1119px) {
       .ouro-top-nav .ouro-container {
         display: flex;
         align-items: center;
@@ -2856,3 +3101,428 @@ body {
         animation: none;
       }
     }
+
+
+/* Pricing reuses the shared page shell, controls, actions and theme tokens. */
+.ouro-pricing-page .ouro-detail-hero {
+  max-width: 850px;
+}
+
+.ouro-pricing-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ouro-space-5);
+}
+
+.ouro-pricing-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--ouro-space-6);
+  border: 1px solid var(--ouro-line);
+  border-radius: 24px;
+  background: var(--ouro-surface);
+}
+
+.ouro-pricing-service {
+  border-color: color-mix(in srgb, var(--ouro-primary) 38%, var(--ouro-line));
+  background: color-mix(in srgb, var(--ouro-primary) 5%, var(--ouro-surface));
+}
+
+.ouro-pricing-card h2 {
+  margin-bottom: var(--ouro-space-4);
+}
+
+.ouro-pricing-card p {
+  color: var(--ouro-ink-2);
+  line-height: 1.8;
+}
+
+.ouro-pricing-card .ouro-pricing-price,
+.ouro-pricing-card .ouro-pricing-quote {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  margin-bottom: var(--ouro-space-4);
+  color: var(--ouro-ink);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.ouro-pricing-price { font-size: 42px; }
+.ouro-pricing-quote { font-size: 24px; }
+
+.ouro-pricing-audience { margin-bottom: var(--ouro-space-5); }
+.ouro-pricing-scope { margin-bottom: var(--ouro-space-3); }
+
+.ouro-pricing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ouro-space-3);
+  margin-top: auto;
+  padding-top: var(--ouro-space-6);
+}
+
+.ouro-pricing-actions a {
+  max-width: 100%;
+  text-align: center;
+  white-space: normal;
+}
+
+.ouro-pricing-stages {
+  list-style: none;
+  margin: var(--ouro-space-6) 0 0;
+  padding: 0;
+}
+
+.ouro-pricing-stages li {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.5fr);
+  gap: var(--ouro-space-6);
+  padding: var(--ouro-space-5) 0;
+  border-bottom: 1px solid var(--ouro-line);
+}
+
+.ouro-pricing-stages h3 {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+.ouro-pricing-stages p,
+.ouro-pricing-cooperation p {
+  color: var(--ouro-ink-2);
+  line-height: 1.8;
+}
+
+.ouro-pricing-cooperation {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.5fr);
+  gap: var(--ouro-space-6);
+  padding: var(--ouro-space-6);
+  border: 1px solid var(--ouro-line);
+  border-radius: 24px;
+  background: var(--ouro-surface);
+}
+
+.ouro-pricing-cooperation p + p { margin-top: var(--ouro-space-3); }
+
+.ouro-pricing-faq {
+  margin-top: var(--ouro-space-6);
+  border-top: 1px solid var(--ouro-line);
+}
+
+.ouro-pricing-faq details {
+  padding: var(--ouro-space-5) 0;
+  border-bottom: 1px solid var(--ouro-line);
+}
+
+.ouro-pricing-faq summary {
+  color: var(--ouro-ink);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.ouro-pricing-faq details p {
+  margin-top: var(--ouro-space-3);
+  max-width: 900px;
+  color: var(--ouro-ink-2);
+  line-height: 1.8;
+}
+
+.ouro-pricing-notes {
+  margin-top: var(--ouro-space-7);
+  color: var(--ouro-ink-2);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ouro-pricing-notes a { display: inline-block; margin-top: var(--ouro-space-3); }
+
+@media (max-width: 767px) {
+  .ouro-pricing-options,
+  .ouro-pricing-stages li,
+  .ouro-pricing-cooperation {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ouro-pricing-card,
+  .ouro-pricing-cooperation {
+    padding: var(--ouro-space-5);
+  }
+
+  .ouro-pricing-stages li { gap: var(--ouro-space-2); }
+  .ouro-pricing-cooperation { gap: var(--ouro-space-4); }
+}
+
+/* One footer template is mounted by the existing site lifecycle. */
+.ouro-shared-footer {
+  position: relative;
+  z-index: 10;
+  margin-top: 80px;
+  padding: 48px 0 28px;
+  background: var(--ouro-footer-bg);
+  color: var(--ouro-footer-ink);
+}
+
+#cta > .ouro-shared-footer { margin-top: 0; }
+
+.ouro-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.15fr 1.2fr;
+  gap: 40px;
+}
+
+.ouro-footer-grid > div { min-width: 0; }
+.ouro-footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.ouro-footer-grid h2 {
+  margin-bottom: 16px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.ouro-footer-grid p,
+.ouro-footer-grid ul {
+  color: var(--ouro-footer-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+.ouro-footer-grid ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ouro-footer-grid li + li { margin-top: 8px; }
+.ouro-footer-grid a { color: inherit; }
+.ouro-footer-grid a:hover { color: var(--ouro-cyan-500); }
+.ouro-footer-contact {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.ouro-footer-bottom {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--ouro-footer-line);
+  color: var(--ouro-footer-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.ouro-shared-footer a:focus-visible {
+  outline: 2px solid var(--ouro-cyan-500);
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+
+.ouro-contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.35fr);
+  gap: var(--ouro-space-7);
+  align-items: start;
+}
+
+.ouro-contact-context p {
+  margin-top: var(--ouro-space-4);
+  color: var(--ouro-ink-2);
+  line-height: 1.8;
+}
+.ouro-contact-form {
+  min-width: 0;
+  padding: var(--ouro-space-6);
+  border: 1px solid var(--ouro-line);
+  border-radius: 24px;
+  background: var(--ouro-surface);
+}
+.ouro-contact-form fieldset {
+  min-inline-size: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.ouro-contact-status {
+  margin: var(--ouro-space-5) 0;
+  padding: var(--ouro-space-4);
+  border: 1px solid color-mix(in srgb, var(--ouro-primary) 30%, var(--ouro-line));
+  border-radius: 12px;
+  color: var(--ouro-ink-2);
+  background: color-mix(in srgb, var(--ouro-primary) 5%, var(--ouro-surface));
+  font-size: 14px;
+  line-height: 1.8;
+}
+.ouro-contact-status[data-state="error"] { border-color: #b45309; }
+.ouro-contact-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ouro-space-5);
+}
+.ouro-contact-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--ouro-space-2);
+}
+.ouro-contact-field-wide { grid-column: 1 / -1; }
+.ouro-contact-field label {
+  color: var(--ouro-ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.ouro-contact-field input,
+.ouro-contact-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--ouro-line);
+  border-radius: 10px;
+  color: var(--ouro-ink);
+  background: var(--ouro-background);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.ouro-contact-field textarea {
+  resize: vertical;
+  min-height: 170px;
+}
+.ouro-contact-field input:focus-visible,
+.ouro-contact-field textarea:focus-visible,
+.ouro-contact-submit:focus-visible {
+  outline: 2px solid var(--ouro-primary);
+  outline-offset: 3px;
+}
+.ouro-contact-form :disabled { cursor: not-allowed; }
+.ouro-contact-submit:disabled { opacity: 0.6; }
+.ouro-contact-submit {
+  max-width: 100%;
+  font: inherit;
+  white-space: normal;
+  text-align: center;
+}
+.ouro-contact-data-note {
+  margin: var(--ouro-space-5) 0;
+  color: var(--ouro-ink-2);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.ouro-contact-botcheck { display: none; }
+
+@media (max-width: 1023px) {
+  .ouro-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ouro-contact-layout { gap: var(--ouro-space-5); }
+}
+
+@media (max-width: 767px) {
+  .ouro-contact-layout,
+  .ouro-contact-fields { grid-template-columns: minmax(0, 1fr); }
+  .ouro-contact-form { padding: var(--ouro-space-5); }
+  .ouro-contact-context { margin-bottom: var(--ouro-space-4); }
+  .ouro-shared-footer { padding-top: 32px; }
+  .ouro-footer-grid { gap: 32px 24px; }
+  .ouro-footer-brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 479px) {
+  .ouro-footer-grid { grid-template-columns: minmax(0, 1fr); }
+  .ouro-footer-brand { grid-column: auto; }
+}
+
+.ouro-contact-form .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ouro-community-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ouro-space-5);
+  align-items: start;
+}
+
+.ouro-community-card {
+  min-width: 0;
+  padding: var(--ouro-space-6);
+  border: 1px solid var(--ouro-line);
+  border-radius: 24px;
+  background: var(--ouro-surface);
+}
+
+.ouro-community-icon {
+  width: 28px;
+  height: 28px;
+  margin-bottom: var(--ouro-space-5);
+  color: var(--ouro-primary);
+}
+
+.ouro-community-card h2 { margin-bottom: var(--ouro-space-4); }
+
+.ouro-community-card p {
+  color: var(--ouro-ink-2);
+  line-height: 1.8;
+}
+
+.ouro-community-card .ouro-btn-primary {
+  max-width: 100%;
+  margin-top: var(--ouro-space-6);
+  white-space: normal;
+  text-align: center;
+}
+
+.ouro-community-group-name { margin-bottom: var(--ouro-space-5); }
+
+.ouro-community-qr {
+  width: min(100%, 264px);
+  margin: 0 0 var(--ouro-space-4);
+}
+
+.ouro-community-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ouro-community-qr figcaption,
+.ouro-community-expiry {
+  margin-top: var(--ouro-space-3);
+  color: var(--ouro-ink-2);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ouro-community-card [data-community-full],
+.ouro-community-contact {
+  display: inline-block;
+  margin-top: var(--ouro-space-4);
+  font-size: 14px;
+}
+
+.ouro-community-status {
+  padding: var(--ouro-space-4);
+  border-radius: 12px;
+  background: var(--ouro-background);
+}
+
+@media (max-width: 767px) {
+  .ouro-community-grid { grid-template-columns: minmax(0, 1fr); }
+  .ouro-community-card { padding: var(--ouro-space-5); }
+}

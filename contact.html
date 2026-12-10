@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-locale="zh" data-page="contact">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="了解潮汐栈开放的技术体系、自主采用与专业引入方式，以及覆盖培训、实施、部署和后续演进的持续支持。">
+  <title>商业合作 — 潮汐栈</title>
+  <link rel="icon" href="assets/tidestack-logo.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      const storageKey = 'tidestack-theme';
+      const root = document.documentElement;
+
+      try {
+        const storedTheme = window.localStorage.getItem(storageKey);
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : prefersDark ? 'dark' : 'light';
+        root.dataset.theme = theme;
+        root.classList.toggle('dark', theme === 'dark');
+        root.classList.toggle('light', theme === 'light');
+      } catch (error) {
+        const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        root.dataset.theme = theme;
+        root.classList.toggle('dark', theme === 'dark');
+        root.classList.toggle('light', theme === 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=20261210m">
+  <script src="contact-config.js?v=20261210l" defer></script>
+  <script src="site.js?v=20261210m" defer></script>
+  <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js" defer onload="window.tidestackRefreshIcons && window.tidestackRefreshIcons()"></script>
+</head>
+<body>
+  <nav class="ouro-top-nav fixed top-0 left-0 right-0 z-50 border-b" data-site-nav>
+    <div class="ouro-container flex items-center justify-between h-full">
+      <a href="index.html" class="flex items-center gap-3" data-dom-id="nav-logo">
+        <img src="assets/tidestack-logo.svg" alt="潮汐栈 TideStack" class="h-8 w-auto" style="filter: drop-shadow(0 1px 1px rgba(15, 23, 42, 0.06));">
+        <span class="font-semibold text-lg" style="color: var(--ouro-ink);" data-dom-id="nav-brand">潮汐栈</span>
+      </a>
+      <div class="ouro-desktop-nav items-center gap-6">
+        <a href="index.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-home" data-i18n="nav-home">首页</a>
+        <a href="architecture.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-architecture" data-i18n="nav-architecture">架构</a>
+        <a href="features.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-features" data-i18n="nav-features">特性</a>
+        <a href="roadmap.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-roadmap" data-i18n="nav-roadmap">路线图</a>
+        <a href="community.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-i18n="nav-community">社区</a>
+        <a href="contact.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink);" data-dom-id="nav-pricing" data-i18n="nav-pricing" aria-current="page">商业合作</a>
+      </div>
+      <div class="ouro-desktop-actions items-center gap-4">
+        <button type="button" class="ouro-icon-button" data-theme-toggle aria-label="切换到暗色模式" title="切换到暗色模式"><i data-lucide="moon" class="theme-icon theme-icon-dark w-4 h-4" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-light w-4 h-4" aria-hidden="true"></i></button>
+        <div class="ouro-locale-switch" role="group" aria-label="语言切换"><button type="button" class="ouro-locale-button" data-locale-option="zh" aria-pressed="true">中</button><button type="button" class="ouro-locale-button" data-locale-option="en" aria-pressed="false">EN</button></div>
+        <a href="/dev-docs/" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-docs" data-i18n="nav-docs">文档</a>
+        <a href="https://github.com/TideStack-Forge" target="_blank" rel="noopener noreferrer" class="ouro-nav-link text-sm font-medium inline-flex items-center gap-1" style="color: var(--ouro-ink-2);" data-dom-id="nav-github"><span class="nav-link-label">GitHub</span><i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i></a>
+        <a href="/dev-docs/docs/getting-started/" class="ouro-btn-primary text-sm" data-dom-id="nav-cta" data-i18n="nav-cta">快速开始</a>
+      </div>
+      <div class="ouro-mobile-actions" aria-label="移动端站点控制"><button type="button" class="ouro-icon-button" data-theme-toggle aria-label="切换到暗色模式" title="切换到暗色模式"><i data-lucide="moon" class="theme-icon theme-icon-dark w-4 h-4" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-light w-4 h-4" aria-hidden="true"></i></button><div class="ouro-locale-switch" role="group" aria-label="语言切换"><button type="button" class="ouro-locale-button" data-locale-option="zh" aria-pressed="true">中</button><button type="button" class="ouro-locale-button" data-locale-option="en" aria-pressed="false">EN</button></div><button type="button" class="ouro-mobile-menu-button" data-mobile-menu-toggle aria-controls="mobile-menu" aria-expanded="false" aria-label="打开导航菜单"><i data-lucide="menu" class="menu-icon-open w-5 h-5" aria-hidden="true"></i><i data-lucide="x" class="menu-icon-close w-5 h-5" aria-hidden="true"></i></button></div>
+    </div>
+    <div class="ouro-mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+      <div class="ouro-container">
+        <div class="ouro-mobile-menu-links"><a href="index.html" data-i18n="nav-home">首页</a><a href="architecture.html" data-i18n="nav-architecture">架构</a><a href="features.html" data-i18n="nav-features">特性</a><a href="roadmap.html" data-i18n="nav-roadmap">路线图</a><a href="community.html" data-i18n="nav-community">社区</a><a href="contact.html" data-i18n="nav-pricing" aria-current="page">商业合作</a></div>
+        <div class="ouro-mobile-menu-controls"><div class="ouro-mobile-menu-secondary-links"><a href="/dev-docs/" data-i18n="nav-docs">文档</a><a href="https://github.com/TideStack-Forge" target="_blank" rel="noopener noreferrer"><span>GitHub</span><i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i></a></div><a href="/dev-docs/docs/getting-started/" class="ouro-btn-primary text-sm" data-i18n="nav-cta">快速开始</a></div>
+      </div>
+    </div>
+  </nav>
+  <main class="ouro-detail-page ouro-pricing-page ouro-contact-page">
+    <div class="ouro-container">
+      <header class="ouro-detail-hero">
+        <p class="ouro-detail-eyebrow" data-i18n="contact-eyebrow">商业合作</p>
+        <h1 class="ouro-h1" data-i18n="pricing-title">开放的技术体系，持续的专业支持</h1>
+        <p class="ouro-body-lg" data-i18n="pricing-intro">企业团队可以自主采用和扩展潮汐栈，也可以通过专业合作引入整套技术体系，获得覆盖学习、实施、部署与后续演进的技术支持。</p>
+      </header>
+      <section class="ouro-pricing-options" aria-label="开源版本与专业服务" data-i18n-aria-label="pricing-options-label">
+        <article class="ouro-pricing-card">
+          <h2 class="ouro-h3" data-i18n="pricing-open-title">开源版本</h2>
+          <p class="ouro-pricing-price" data-i18n="pricing-open-price">免费</p>
+          <p class="ouro-pricing-audience" data-i18n="pricing-open-audience">面向能够自主开发和维护的企业团队与实施伙伴。</p>
+          <p class="ouro-pricing-scope" data-i18n="pricing-open-scope">不设功能、用户数、应用数量或使用期限限制，支持商业使用、私有部署和按需修改。</p>
+          <p data-i18n="pricing-open-start">团队可以根据业务需要组织开发与部署。从文档了解平台，再使用公开源码开始实践。</p>
+          <div class="ouro-pricing-actions">
+            <a href="/dev-docs/" class="ouro-btn-primary" data-i18n="pricing-docs">阅读文档</a>
+            <a href="https://github.com/TideStack-Forge" class="ouro-btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="pricing-source">查看公开源码</a>
+          </div>
+        </article>
+        <article class="ouro-pricing-card ouro-pricing-service">
+          <h2 class="ouro-h3" data-i18n="pricing-service-title">专业服务</h2>
+          <p class="ouro-pricing-quote" data-i18n="pricing-service-price">体系引入与持续支持</p>
+          <p class="ouro-pricing-audience" data-i18n="pricing-service-audience">面向希望引入整套技术体系、建设团队能力，并获得项目指导与持续支持的企业团队和实施伙伴。</p>
+          <p class="ouro-pricing-scope" data-i18n="pricing-service-scope">围绕团队正在建设的应用，约定学习目标、项目范围、协作方式和交付内容。</p>
+          <p data-i18n="pricing-service-period">可以按项目开展，也可以在约定周期内持续协作。</p>
+          <div class="ouro-pricing-actions">
+            <a href="#inquiry" class="ouro-btn-primary" data-i18n="pricing-contact-action">聊聊您的需求</a>
+            <a href="#professional-services" class="ouro-btn-secondary" data-i18n="pricing-service-action">了解服务内容</a>
+          </div>
+        </article>
+      </section>
+      <section class="ouro-detail-section" id="professional-services" aria-labelledby="pricing-services-title">
+        <h2 id="pricing-services-title" class="ouro-h2" data-i18n="pricing-stages-title">从上手到上线，获得适合项目的指导与支持</h2>
+        <ol class="ouro-pricing-stages" role="list">
+          <li>
+            <h3 data-i18n="pricing-stage-learning-title">学会平台，完成第一次实践</h3>
+            <p data-i18n="pricing-stage-learning-body">结合团队的开发背景安排平台入门和实操培训，帮助开发者理解模型、页面与流程的协作方式，并完成适合项目的练习。</p>
+          </li>
+          <li>
+            <h3 data-i18n="pricing-stage-modeling-title">把业务需求转成应用设计</h3>
+            <p data-i18n="pricing-stage-modeling-body">围绕具体业务梳理对象与关系，指导页面、权限和流程设计，帮助团队明确配置方式、扩展位置与验证重点。</p>
+          </li>
+          <li>
+            <h3 data-i18n="pricing-stage-development-title">解决开发与集成中的问题</h3>
+            <p data-i18n="pricing-stage-development-body">针对代码扩展、组件使用和已有系统对接提供答疑与技术分析，帮助团队理解问题原因，选择适合当前应用的处理方式。</p>
+          </li>
+          <li>
+            <h3 data-i18n="pricing-stage-deployment-title">准备部署，处理上线问题</h3>
+            <p data-i18n="pricing-stage-deployment-body">结合部署环境核对应用准备、配置与验证步骤，协助排查部署和运行问题，为上线准备提供技术支持。</p>
+          </li>
+          <li>
+            <h3 data-i18n="pricing-stage-upgrades-title">支持后续变更与升级</h3>
+            <p data-i18n="pricing-stage-upgrades-body">根据业务变化和维护情况，讨论模型调整、兼容性与升级路径，帮助团队安排后续工作。</p>
+          </li>
+        </ol>
+      </section>
+      <section class="ouro-detail-section" aria-labelledby="pricing-scope-title">
+        <div class="ouro-pricing-cooperation">
+          <h2 id="pricing-scope-title" class="ouro-h2" data-i18n="pricing-scope-title">怎样确定合作范围</h2>
+          <div>
+            <p data-i18n="pricing-scope-input">先说明业务目标、团队情况、使用版本、部署环境和期望周期。</p>
+            <p data-i18n="pricing-scope-agreement">双方据此确认需要的培训与支持、职责分工、交付内容和协作安排，再确定投入及报价。</p>
+            <p data-i18n="pricing-scope-period">服务范围、投入、响应安排和交付时间在具体合作中约定。</p>
+          </div>
+        </div>
+      </section>
+      <section class="ouro-detail-section" aria-labelledby="pricing-faq-title">
+        <h2 id="pricing-faq-title" class="ouro-h2" data-i18n="pricing-faq-title">常见问题</h2>
+        <div class="ouro-pricing-faq">
+          <details>
+            <summary data-i18n="pricing-faq-commercial-question">商业项目可以免费使用吗？</summary>
+            <p data-i18n="pricing-faq-commercial-answer">可以。开源版本支持商业使用、私有部署和按需修改，使用时应遵守适用的开源及第三方许可证。</p>
+          </details>
+          <details>
+            <summary data-i18n="pricing-faq-services-question">专业服务包含什么，怎样报价？</summary>
+            <p data-i18n="pricing-faq-services-answer">专业服务提供培训、设计与实施指导、开发集成答疑、部署排查及后续变更升级支持。实际内容按项目约定，报价根据目标、范围、复杂度和周期确定。</p>
+          </details>
+          <details>
+            <summary data-i18n="pricing-faq-targeted-question">可以只选择单项培训或专项支持吗？</summary>
+            <p data-i18n="pricing-faq-targeted-answer">可以。可以围绕单项培训、专项问题或整个项目讨论合作范围，并约定相应的交付、投入和协作周期。</p>
+          </details>
+        </div>
+      </section>
+      <section class="ouro-detail-section" id="inquiry" aria-labelledby="inquiry-title">
+        <div class="ouro-contact-layout">
+          <div class="ouro-contact-context">
+            <h2 id="inquiry-title" class="ouro-h2" data-i18n="contact-inquiry-title">聊聊您的需求</h2>
+            <p data-i18n="contact-inquiry-copy">留下邮箱与需求，便于我们了解您的情况并回复。</p>
+          </div>
+          <form class="ouro-contact-form" data-contact-form method="post" aria-labelledby="inquiry-title" aria-describedby="contact-status contact-data-note">
+            <p class="ouro-contact-status" id="contact-status" data-contact-status data-state="preparing" data-i18n="contact-status-preparing" role="status" aria-live="polite" aria-atomic="true">咨询通道准备中，暂未开放发送。您可以先阅读文档与服务说明。</p>
+            <fieldset data-contact-fields disabled>
+              <legend class="sr-only" data-i18n="contact-fields-label">咨询信息</legend>
+              <div class="ouro-contact-fields">
+                <div class="ouro-contact-field">
+                  <label for="contact-name" data-i18n="contact-name-label">姓名（选填）</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120">
+                </div>
+                <div class="ouro-contact-field">
+                  <label for="contact-company" data-i18n="contact-company-label">公司（选填）</label>
+                  <input id="contact-company" name="company" type="text" autocomplete="organization" maxlength="200">
+                </div>
+                <div class="ouro-contact-field ouro-contact-field-wide">
+                  <label for="contact-email" data-i18n="contact-email-label">邮箱（必填）</label>
+                  <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+                </div>
+                <div class="ouro-contact-field ouro-contact-field-wide">
+                  <label for="contact-message" data-i18n="contact-message-label">需求说明（必填）</label>
+                  <textarea id="contact-message" name="message" rows="6" maxlength="10000" required></textarea>
+                </div>
+              </div>
+              <input type="checkbox" name="botcheck" class="ouro-contact-botcheck" tabindex="-1" aria-hidden="true">
+              <p id="contact-data-note" class="ouro-contact-data-note" data-i18n="contact-data-note">提交的信息仅用于回复本次咨询，并由 Web3Forms 处理和转发。请勿填写密码或与咨询无关的敏感信息。</p>
+              <button type="submit" class="ouro-btn-primary ouro-contact-submit" data-contact-submit data-i18n="contact-submit-preparing" disabled>通道准备中</button>
+            </fieldset>
+            <noscript><p class="ouro-contact-data-note">请启用 JavaScript 查看咨询通道状态。 / Enable JavaScript to check consultation availability.</p></noscript>
+          </form>
+        </div>
+      </section>
+      <aside class="ouro-pricing-notes">
+        <p data-i18n="pricing-license-note">开源代码及第三方依赖适用各自许可证，使用、修改和分发时应履行相应义务。</p>
+        <p data-i18n="pricing-assets-note">当前可获取的资产以真实公开仓库和文档为准。</p>
+        <p data-i18n="pricing-roadmap-note">未来方向的成熟度以路线图各节点状态为准。</p>
+        <a class="ouro-detail-link" href="roadmap.html" data-i18n="pricing-roadmap-link">查看路线图</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="ouro-shared-footer" data-site-footer></footer>
+</body>
+</html>

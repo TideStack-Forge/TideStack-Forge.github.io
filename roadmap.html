@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="回顾潮汐栈自 2022 年起在模型、流程与开发平台上的持续积累，了解 TideStack Skills、TideForge 与 MCP 的 AI 演进方向。">
+  <meta name="description" content="回顾潮汐栈自 2022 年起的模型、流程与开发平台积累，了解技术基座和 AI 两个方向的持续演进及当前研发状态。">
   <title>路线图 — 潮汐栈</title>
   <link rel="icon" href="assets/tidestack-logo.svg" type="image/svg+xml">
   <script>
@@ -26,8 +26,8 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261208b">
-  <script src="site.js?v=20261208e" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261210m">
+  <script src="site.js?v=20261210m" defer></script>
   <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js" defer onload="window.tidestackRefreshIcons && window.tidestackRefreshIcons()"></script>
 </head>
 <body>
@@ -42,6 +42,8 @@
         <a href="architecture.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-architecture" data-i18n="nav-architecture">架构</a>
         <a href="features.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-features" data-i18n="nav-features">特性</a>
         <a href="roadmap.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink);" data-dom-id="nav-roadmap" data-i18n="nav-roadmap" aria-current="page">路线图</a>
+        <a href="community.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-i18n="nav-community">社区</a>
+        <a href="contact.html" class="ouro-nav-link text-sm font-medium" style="color: var(--ouro-ink-2);" data-dom-id="nav-pricing" data-i18n="nav-pricing">商业合作</a>
       </div>
       <div class="ouro-desktop-actions items-center gap-4">
         <button type="button" class="ouro-icon-button" data-theme-toggle aria-label="切换到暗色模式" title="切换到暗色模式"><i data-lucide="moon" class="theme-icon theme-icon-dark w-4 h-4" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-light w-4 h-4" aria-hidden="true"></i></button>
@@ -54,7 +56,7 @@
     </div>
     <div class="ouro-mobile-menu" id="mobile-menu" data-mobile-menu hidden>
       <div class="ouro-container">
-        <div class="ouro-mobile-menu-links"><a href="index.html" data-i18n="nav-home">首页</a><a href="architecture.html" data-i18n="nav-architecture">架构</a><a href="features.html" data-i18n="nav-features">特性</a><a href="roadmap.html" data-i18n="nav-roadmap" aria-current="page">路线图</a></div>
+        <div class="ouro-mobile-menu-links"><a href="index.html" data-i18n="nav-home">首页</a><a href="architecture.html" data-i18n="nav-architecture">架构</a><a href="features.html" data-i18n="nav-features">特性</a><a href="roadmap.html" data-i18n="nav-roadmap" aria-current="page">路线图</a><a href="community.html" data-i18n="nav-community">社区</a><a href="contact.html" data-i18n="nav-pricing">商业合作</a></div>
         <div class="ouro-mobile-menu-controls"><div class="ouro-mobile-menu-secondary-links"><a href="/dev-docs/" data-i18n="nav-docs">文档</a><a href="https://github.com/TideStack-Forge" target="_blank" rel="noopener noreferrer"><span>GitHub</span><i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i></a></div><a href="/dev-docs/docs/getting-started/" class="ouro-btn-primary text-sm" data-i18n="nav-cta">快速开始</a></div>
       </div>
     </div>
@@ -63,7 +65,7 @@
     <div class="ouro-container">
       <header class="ouro-detail-hero">
         <h1 class="ouro-h1" data-i18n="standalone-roadmap-title">路线图</h1>
-        <p class="ouro-body-lg" data-i18n="standalone-roadmap-copy">自 2022 年起，潮汐栈持续建设模型驱动的应用平台，让数据、界面、流程与业务协作逐步贯通，并向 AI 驱动的应用研发演进。</p>
+        <p class="ouro-body-lg" data-i18n="standalone-roadmap-copy">自 2022 年起，潮汐栈持续建设模型驱动的应用平台，让数据、界面、流程与业务协作逐步贯通。未来沿技术基座和 AI 两个方向继续演进。</p>
       </header>
       <nav class="ouro-roadmap-nav" aria-label="路线图年份导航" data-i18n-aria-label="roadmap-nav-label">
         <a data-year="2022" href="#roadmap-2022">2022</a>
@@ -687,36 +689,91 @@
           <li class="ouro-roadmap-year" data-year="future" id="roadmap-future">
             <header class="ouro-roadmap-year-heading">
               <h3 data-i18n="roadmap-future-label">未来</h3>
-              <p data-i18n="roadmap-year-future-title">AI 研发</p>
+              <p data-i18n="roadmap-year-future-title">技术基座与 AI</p>
             </header>
-            <ol class="ouro-roadmap-milestones" role="list">
-              <li class="ouro-roadmap-milestone ouro-roadmap-future ouro-roadmap-major">
-                <p class="ouro-roadmap-date" data-i18n="roadmap-ai-skills-status">持续完善</p>
-                <div class="ouro-roadmap-content">
-                  <h4 data-i18n="roadmap-ai-skills-title">TideStack Skills</h4>
-                  <p data-i18n="roadmap-ai-skills-body">持续完善已有的平台开发技能，帮助 AI 依据平台知识、资源规范和验证方法复用能力构建应用。</p>
-                </div>
-              </li>
-              <li class="ouro-roadmap-milestone ouro-roadmap-future ouro-roadmap-major">
-                <p class="ouro-roadmap-date" data-i18n="roadmap-ai-forge-status">研发中</p>
-                <div class="ouro-roadmap-content">
-                  <h4 data-i18n="roadmap-ai-forge-title">TideForge</h4>
-                  <p data-i18n="roadmap-ai-forge-body">面向企业应用研发，串联需求、设计、Agent 执行、人工评审与验证，当前聚焦本地技术预览。</p>
-                </div>
-              </li>
-              <li class="ouro-roadmap-milestone ouro-roadmap-future ouro-roadmap-major">
-                <p class="ouro-roadmap-date" data-i18n="roadmap-ai-mcp-status">规划中</p>
-                <div class="ouro-roadmap-content">
-                  <h4 data-i18n="roadmap-ai-mcp-title">MCP 平台工具服务</h4>
-                  <p data-i18n="roadmap-ai-mcp-body">规划向外部 AI 助手开放潮汐栈平台工具，使其能够通过 MCP 使用平台能力。具体工具与授权范围将在后续设计中确定。</p>
-                </div>
-              </li>
-            </ol>
+            <div class="ouro-roadmap-directions">
+              <section class="ouro-roadmap-direction" aria-labelledby="roadmap-foundation-label">
+                <h4 class="ouro-roadmap-direction-title" id="roadmap-foundation-label" data-i18n="roadmap-foundation-label">技术基座</h4>
+                <p class="ouro-roadmap-direction-summary" data-i18n="roadmap-foundation-summary">完善业务应用的运行、组织、扩展与多端交付基础。</p>
+                <ol class="ouro-roadmap-milestones" role="list">
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-foundation-mobile-app-status">规划中</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-foundation-mobile-app-title">移动端 App 生成</h5>
+                      <p data-i18n="roadmap-foundation-mobile-app-body">让现场录入、任务处理与业务查询延伸到移动端，规划复用业务模型和页面定义生成 App。</p>
+                    </div>
+                  </li>
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-foundation-mini-program-status">规划中</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-foundation-mini-program-title">小程序生成</h5>
+                      <p data-i18n="roadmap-foundation-mini-program-body">为服务申请、信息采集和业务查询提供轻量入口，规划从应用定义生成小程序页面与交互。</p>
+                    </div>
+                  </li>
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future ouro-roadmap-major">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-foundation-document-chain-status">研发中</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-foundation-document-chain-title">单据链</h5>
+                      <p data-i18n="roadmap-foundation-document-chain-body">连接上下游业务单据，按规则转换字段、分配数量并追溯来源，保留单据之间的业务关联。</p>
+                    </div>
+                  </li>
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-foundation-multi-client-status">研发中</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-foundation-multi-client-title">多端菜单与权限</h5>
+                      <p data-i18n="roadmap-foundation-multi-client-body">为 Web、App 和微信小程序分别配置菜单入口与访问权限，让同一业务在不同终端提供合适的入口。</p>
+                    </div>
+                  </li>
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-foundation-role-projection-status">方案设计中</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-foundation-role-projection-title">组织角色投射</h5>
+                      <p data-i18n="roadmap-foundation-role-projection-body">拟将组织关系映射到应用角色与权限，让组织职责参与授权配置。</p>
+                    </div>
+                  </li>
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-foundation-multi-tenant-status">研发中</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-foundation-multi-tenant-title">多租户隔离</h5>
+                      <p data-i18n="roadmap-foundation-multi-tenant-body">完善租户上下文、数据与访问隔离，为多租户应用明确运行与授权边界。</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="ouro-roadmap-direction" data-track="ai" aria-labelledby="roadmap-ai-label">
+                <h4 class="ouro-roadmap-direction-title" id="roadmap-ai-label" data-i18n="roadmap-ai-label">AI</h4>
+                <p class="ouro-roadmap-direction-summary" data-i18n="roadmap-ai-summary">依托平台模型与工具，让 AI 辅助应用开发和研发协作。</p>
+                <ol class="ouro-roadmap-milestones" role="list">
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future ouro-roadmap-major">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-ai-skills-status">持续完善</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-ai-skills-title">TideStack Skills</h5>
+                      <p data-i18n="roadmap-ai-skills-body">持续完善已有的平台开发技能，帮助 AI 依据平台知识、资源规范和验证方法复用能力构建应用。</p>
+                    </div>
+                  </li>
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future ouro-roadmap-major">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-ai-mcp-status">内部验证中</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-ai-mcp-title">MCP 平台工具服务</h5>
+                      <p data-i18n="roadmap-ai-mcp-body">通过 MCP 连接 AI 助手与平台工具，围绕明确的授权范围逐步开放可调用能力。</p>
+                    </div>
+                  </li>
+                  <li class="ouro-roadmap-milestone ouro-roadmap-future ouro-roadmap-major">
+                    <p class="ouro-roadmap-date" data-i18n="roadmap-ai-forge-status">单机技术预览</p>
+                    <div class="ouro-roadmap-content">
+                      <h5 data-i18n="roadmap-ai-forge-title">TideForge</h5>
+                      <p data-i18n="roadmap-ai-forge-body">串联需求、设计、Agent 执行、人工评审与验证，探索企业应用的 AI 研发协作。</p>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+            </div>
           </li>
         </ol>
-        <p class="ouro-caption ouro-roadmap-note" data-i18n="roadmap-ai-note">未来方向的具体交付时间随研发进展与实际规划确定。</p>
+        <p class="ouro-caption ouro-roadmap-note" data-i18n="roadmap-ai-note">未来节点按用户使用场景组织，具体交付时间随各方向研发进展与实际规划确定。</p>
       </section>
     </div>
   </main>
+  <footer class="ouro-shared-footer" data-site-footer></footer>
 </body>
 </html>

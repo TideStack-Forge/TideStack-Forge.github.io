@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-locale="zh" data-page="contact">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>商业合作 — 潮汐栈</title>
+  <link rel="icon" href="assets/tidestack-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261210m">
+  <script src="site.js?v=20261210m" defer></script>
+</head>
+<body>
+  <main class="ouro-detail-page">
+    <div class="ouro-container">
+      <p>商业合作页面已迁移。 / The page has moved.</p>
+      <a class="ouro-detail-link" id="business-page-link" href="contact.html">商业合作 / Work with us →</a>
+    </div>
+  </main>
+  <footer class="ouro-shared-footer" data-site-footer></footer>
+  <script>
+    const destination = 'contact.html' + window.location.search + window.location.hash;
+    document.getElementById('business-page-link').href = destination;
+    window.location.replace(destination);
+  </script>
+</body>
+</html>
